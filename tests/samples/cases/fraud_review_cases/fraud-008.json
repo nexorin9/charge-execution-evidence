@@ -1,0 +1,17 @@
+{
+  "case_id": "fraud-008",
+  "title": "挂床住院：住院期间无实际诊疗执行",
+  "source": "医疗保障基金使用监督管理条例 · 案例汇编",
+  "rule_refs": [
+    "负面清单 §3.1"
+  ],
+  "facts": {
+    "admission_type": "门诊",
+    "execution_days": 0,
+    "actual_inpatient_days": 6
+  },
+  "expected": {
+    "conclusion": "违规",
+    "reason": "住院期间没有任何执行记录"
+  }
+}

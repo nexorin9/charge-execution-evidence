@@ -1,0 +1,89 @@
+{
+  "batch_no": "settlement_batch_001",
+  "bindings_before": 8,
+  "receipts_before": 5,
+  "bindings_after": 8,
+  "receipts_after": 5,
+  "read_only": true,
+  "consistent": true,
+  "replayed": [
+    {
+      "charge_line_id": "CL-0001",
+      "stored_state": "已写回",
+      "replayed_state": "已写回",
+      "consistent": true,
+      "trail": [
+        "fact.confirmed: 待人工确认 → 已确认",
+        "writeback.succeeded: 已确认 → 已写回"
+      ]
+    },
+    {
+      "charge_line_id": "CL-0002",
+      "stored_state": "已写回",
+      "replayed_state": "已写回",
+      "consistent": true,
+      "trail": [
+        "fact.confirmed: 待人工确认 → 已确认",
+        "writeback.succeeded: 已确认 → 已写回"
+      ]
+    },
+    {
+      "charge_line_id": "CL-0003",
+      "stored_state": "已写回",
+      "replayed_state": "已写回",
+      "consistent": true,
+      "trail": [
+        "fact.confirmed: 待人工确认 → 已确认",
+        "writeback.succeeded: 已确认 → 已写回"
+      ]
+    },
+    {
+      "charge_line_id": "CL-0004",
+      "stored_state": "已写回",
+      "replayed_state": "已写回",
+      "consistent": true,
+      "trail": [
+        "fact.confirmed: 待人工确认 → 已确认",
+        "writeback.succeeded: 已确认 → 已写回"
+      ]
+    },
+    {
+      "charge_line_id": "CL-0005",
+      "stored_state": "已写回",
+      "replayed_state": "已写回",
+      "consistent": true,
+      "trail": [
+        "fact.confirmed: 待人工确认 → 已确认",
+        "writeback.succeeded: 已确认 → 已写回"
+      ]
+    },
+    {
+      "charge_line_id": "CL-0006",
+      "stored_state": "已拒判",
+      "replayed_state": "已拒判",
+      "consistent": true,
+      "trail": [
+        "fact.rejected: ∅ → 已拒判"
+      ]
+    },
+    {
+      "charge_line_id": "CL-0007",
+      "stored_state": "已拒判",
+      "replayed_state": "已拒判",
+      "consistent": true,
+      "trail": [
+        "fact.rejected: ∅ → 已拒判"
+      ]
+    },
+    {
+      "charge_line_id": "CL-0008",
+      "stored_state": "已拒判",
+      "replayed_state": "已拒判",
+      "consistent": true,
+      "trail": [
+        "fact.rejected: ∅ → 已拒判"
+      ]
+    }
+  ],
+  "diffs": []
+}

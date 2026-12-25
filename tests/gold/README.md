@@ -1,0 +1,21 @@
+# tests/gold — 人工标注金标准（60 例）
+
+- **用途**：评估确定性判定内核（resolver + 四类 handler + 按日计费路径）的 precision / recall / 精确匹配率；不参与任何运行时逻辑。
+- **规模**：60 例，正样本 30（应绑定到唯一执行事实或住院聚合事实）/ 负样本 30（应拒判），正负各 50%。
+- **格式**：`cases.jsonl` 每行一例 JSON：
+  - `id` / `note`：编号与人工标注说明；
+  - `charge`：一条费用行（字段与 `ChargeLine` 一致，脱敏样例值）；
+  - `executions` / `visits`：该例可用的执行记录与住院登记（可空，用来表达「缺哪份记录」）；
+  - `expected`：`{ "bind_state": "已装配", "execution_uid": "..." }` 或 `{ "bind_state": "已拒判", "reject_reason": "..." }`。
+- **正样本构成（30）**：手术类 10（编码一致 / 别名一致）、检查检验类 8（lab / exam）、药品医嘱类 6（order / nursing）、按日计费类 6（绑定 `visit:<住院号>` 聚合事实）。
+- **负样本构成（30）**：R1 日期越界 4、缺住院登记 3、无候选 4、R2 科室不一致 4、内涵不一致 5、同分并列 3、低置信度 3、R3 按日计费超住院天数 4。
+- **标注纪律**：全部为合成脱敏样例（人名用「术者甲 / 护士丙 / 护士丁」等占位，不含任何患者可识别信息，`npm run scan:pii` 可复核）；金标准只描述「应该绑定 / 应该拒判及原因」，不复制实现细节。
+- **标注人角色**：按「医保办结算岗主标（结论：应绑定到哪次执行 / 应拒判及原因）+ 病案编码岗复核（编码、科室、日期口径）」的岗位口径合成标注；本轮为开发侧依据该口径产出，**不是**真实医院人员标注，也未使用任何真实患者明细。
+- **防泄漏声明**：
+  - `cases.jsonl` 不被任何运行时模块（`src/core` / `src/adapters` / `src/main` / `src/ui`）导入，仅 `scripts/gold-stats.ts`、`scripts/eval-gold.ts` 与 `tests/gold*.test.*` 在评估期读取；
+  - `expected` 不写入 `ChargeFact`，判定内核看不到标注答案；评估脚本只做「预测 vs 标注」对比并落 `reports/gold-matrix.*`；
+  - 标注里的拒判原因码与 `src/core/resolver/rejections.ts` 的对外原因码同表，但用例输入由场景独立构造，未从实现输出反推。
+- **使用方式**：
+  - `npm run gold -- --stats` 查看正负分布与原因分桶；
+  - `npm run eval:gold` 产出 `reports/gold-matrix.json` 与 `reports/gold-matrix.md`；
+  - `npm test -- gold` 跑夹具结构回归（正负各 30、无重复编号、无患者可识别字段）。

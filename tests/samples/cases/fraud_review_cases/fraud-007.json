@@ -1,0 +1,17 @@
+{
+  "case_id": "fraud-007",
+  "title": "无执行证据的检查检验费用",
+  "source": "医疗保障基金使用监督管理条例 · 案例汇编",
+  "rule_refs": [
+    "负面清单 §3.6",
+    "R4"
+  ],
+  "facts": {
+    "item_name": "胸部CT平扫",
+    "report_ref": ""
+  },
+  "expected": {
+    "conclusion": "违规",
+    "reason": "缺对应检验检查报告与执行记录"
+  }
+}

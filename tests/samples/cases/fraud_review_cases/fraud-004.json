@@ -1,0 +1,18 @@
+{
+  "case_id": "fraud-004",
+  "title": "超标准收费：价格高于目录支付标准",
+  "source": "医疗保障基金使用监督管理条例 · 案例汇编",
+  "rule_refs": [
+    "负面清单 §3.3",
+    "R3"
+  ],
+  "facts": {
+    "item_name": "床位费",
+    "billed_unit_price": 80,
+    "catalog_unit_price": 45
+  },
+  "expected": {
+    "conclusion": "违规",
+    "reason": "按日计费项目单价高于目录标准"
+  }
+}

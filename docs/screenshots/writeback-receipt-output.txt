@@ -1,0 +1,10 @@
+验收批次：settlement_batch_001（从干净状态一条命令跑完）
+  1. 读样例 / 列批次：投递目录发现 1 个批次；样例 settlement_batch_001.xlsx 已放入 D:\Agent-CFRS4\projects\round_113_20261123_003554\charge-execution-evidence\settlement-inbox\settlement_batch_001
+  2. 装配费用事实单：费用行 8 条 → 已装配 5 · 待人工确认 0 · 已拒判 3；跳过脏行 2；耗时 896ms
+  3. 人工确认：确认 5 条（CL-0001、CL-0002、CL-0003、CL-0004、CL-0005）
+  4. 幂等写回（本地协议替身）：成功 5 · 失败 0 · 端点 ins-task.verify.local（替身应答，未连真实院内系统）
+  5. 导出举证表：evidence-settlement_batch_001.csv（8 行 · 列 11 个）
+  6. 落盘：out/charge-facts.csv（8 行）· out/rejected-rows.csv（2 行）· evidence-settlement_batch_001.csv
+回执号：WB-settlement_batch_001-CL-0001、WB-settlement_batch_001-CL-0002、WB-settlement_batch_001-CL-0003、WB-settlement_batch_001-CL-0004、WB-settlement_batch_001-CL-0005
+状态汇总：已写回 5 · 已确认 0 · 已装配 0 · 已拒判 3 · 回执 5 · 金额合计 12404.50
+结论：通过（装配 → 确认 → 写回 → 导出 全链路走通）

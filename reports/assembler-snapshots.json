@@ -1,0 +1,207 @@
+{
+  "generated_from": "assembleChargeFacts",
+  "entries": [
+    {
+      "category": "手术类",
+      "label": "绑定 surgery 执行：执行事实 + 报告引用",
+      "fact": {
+        "charge_line": {
+          "charge_line_id": "SNAP-SURG",
+          "batch_no": "B-TEST",
+          "visit_no": "V-TEST",
+          "settlement_uid": "LS-TEST",
+          "kc22_uid": "KC22-1",
+          "item_code": "330103001",
+          "item_name": "腹腔镜胆囊切除术",
+          "amount": 4200,
+          "quantity": 1,
+          "unit": "次",
+          "charge_date": "2024-11-05",
+          "dept_code": "0301",
+          "dept_name": "普外科",
+          "category": "手术类",
+          "is_daily_billed": false,
+          "source_row_ref": "B-TEST.xlsx#医疗费用明细#4"
+        },
+        "execution_uid": "SNAP-EX-SURG",
+        "evidence_refs": [
+          {
+            "kind": "费用行",
+            "ref": "SNAP-SURG",
+            "source_row_ref": "B-TEST.xlsx#医疗费用明细#4",
+            "label": "收费明细行"
+          },
+          {
+            "kind": "执行事实",
+            "ref": "SNAP-EX-SURG",
+            "source_row_ref": "B-TEST.xlsx#执行记录#2",
+            "label": "手术执行 · 术者 术者甲 · 麻醉 2024-11-05 09:10~2024-11-05 11:40"
+          },
+          {
+            "kind": "报告",
+            "ref": "手术记录:OP-20241105-001",
+            "source_row_ref": "B-TEST.xlsx#执行记录#2",
+            "label": "手术记录 / 报告引用"
+          }
+        ],
+        "is_derived": false,
+        "bind_state": "已装配",
+        "confidence": 1,
+        "matched_by": "rule:R4",
+        "basis_clause": "domain/rules/医保违规负面清单.md｜文号 国务院令第735号（医疗保障基金使用监督管理条例）｜条款 §4 智能审核规则条目 第 6 条｜原文「费用日期不在住院期间：费用发生日期超出住院日期范围，或一次性补传费用明细」；domain/dictionaries/医保结算清单字段规范.md｜文号 国家医疗保障局《医疗保障基金结算清单填写规范》（医保办发〔2021〕34号修订）｜条款 §2 住院诊疗信息关键字段｜原文「手术及操作：名称 + 代码 + 日期 + 麻醉方式 + 术者/麻醉医师姓名与代码」；domain/rules/医保违规负面清单.md｜文号 国务院令第735号（医疗保障基金使用监督管理条例）｜条款 §3.6 虚构医疗服务项目常见表现｜原文「只下医嘱不做检查治疗；没有治疗设备而虚构项目收费；费用清单记录与医嘱或实际使用不符」",
+        "missing_records": [],
+        "lexicon_version": "2024.11-v1"
+      }
+    },
+    {
+      "category": "检查检验类",
+      "label": "lab 执行：科室一致 + 检验报告引用",
+      "fact": {
+        "charge_line": {
+          "charge_line_id": "SNAP-EXAM",
+          "batch_no": "B-TEST",
+          "visit_no": "V-TEST",
+          "settlement_uid": "LS-TEST",
+          "kc22_uid": "KC22-1",
+          "item_code": "310101001",
+          "item_name": "血常规检查",
+          "amount": 4200,
+          "quantity": 1,
+          "unit": "次",
+          "charge_date": "2024-11-03",
+          "dept_code": "0302",
+          "dept_name": "检验科",
+          "category": "检查检验类",
+          "is_daily_billed": false,
+          "source_row_ref": "B-TEST.xlsx#医疗费用明细#4"
+        },
+        "execution_uid": "SNAP-EX-LAB",
+        "evidence_refs": [
+          {
+            "kind": "费用行",
+            "ref": "SNAP-EXAM",
+            "source_row_ref": "B-TEST.xlsx#医疗费用明细#4",
+            "label": "收费明细行"
+          },
+          {
+            "kind": "执行事实",
+            "ref": "SNAP-EX-LAB",
+            "source_row_ref": "snapshot.xlsx#执行记录#3",
+            "label": "化验执行 · 编码 310101001 · 血常规检查"
+          },
+          {
+            "kind": "报告",
+            "ref": "检验报告:LAB-001",
+            "source_row_ref": "snapshot.xlsx#执行记录#3",
+            "label": "检查检验报告引用"
+          }
+        ],
+        "is_derived": false,
+        "bind_state": "已装配",
+        "confidence": 1,
+        "matched_by": "rule:R4",
+        "basis_clause": "domain/rules/医保违规负面清单.md｜文号 国务院令第735号（医疗保障基金使用监督管理条例）｜条款 §4 智能审核规则条目 第 6 条｜原文「费用日期不在住院期间：费用发生日期超出住院日期范围，或一次性补传费用明细」；domain/dictionaries/医保结算清单字段规范.md｜文号 国家医疗保障局《医疗保障基金结算清单填写规范》（医保办发〔2021〕34号修订）｜条款 §2 住院诊疗信息关键字段｜原文「手术及操作：名称 + 代码 + 日期 + 麻醉方式 + 术者/麻醉医师姓名与代码」；domain/rules/医保违规负面清单.md｜文号 国务院令第735号（医疗保障基金使用监督管理条例）｜条款 §3.6 虚构医疗服务项目常见表现｜原文「只下医嘱不做检查治疗；没有治疗设备而虚构项目收费；费用清单记录与医嘱或实际使用不符」",
+        "missing_records": [],
+        "lexicon_version": "2024.11-v1"
+      }
+    },
+    {
+      "category": "药品医嘱类",
+      "label": "order 执行：责任护士 + 医嘱执行引用",
+      "fact": {
+        "charge_line": {
+          "charge_line_id": "SNAP-ORDER",
+          "batch_no": "B-TEST",
+          "visit_no": "V-TEST",
+          "settlement_uid": "LS-TEST",
+          "kc22_uid": "KC22-1",
+          "item_code": "150101001",
+          "item_name": "吡嗪酰胺片",
+          "amount": 4200,
+          "quantity": 1,
+          "unit": "次",
+          "charge_date": "2024-11-04",
+          "dept_code": "0301",
+          "dept_name": "普外科",
+          "category": "药品医嘱类",
+          "is_daily_billed": false,
+          "source_row_ref": "B-TEST.xlsx#医疗费用明细#4"
+        },
+        "execution_uid": "SNAP-EX-ORD",
+        "evidence_refs": [
+          {
+            "kind": "费用行",
+            "ref": "SNAP-ORDER",
+            "source_row_ref": "B-TEST.xlsx#医疗费用明细#4",
+            "label": "收费明细行"
+          },
+          {
+            "kind": "执行事实",
+            "ref": "SNAP-EX-ORD",
+            "source_row_ref": "B-TEST.xlsx#执行记录#2",
+            "label": "医嘱执行 · 吡嗪酰胺片 · 责任护士 护士丁"
+          },
+          {
+            "kind": "报告",
+            "ref": "手术记录:OP-20241105-001",
+            "source_row_ref": "B-TEST.xlsx#执行记录#2",
+            "label": "医嘱执行记录引用"
+          }
+        ],
+        "is_derived": false,
+        "bind_state": "已装配",
+        "confidence": 1,
+        "matched_by": "rule:R4",
+        "basis_clause": "domain/rules/医保违规负面清单.md｜文号 国务院令第735号（医疗保障基金使用监督管理条例）｜条款 §4 智能审核规则条目 第 6 条｜原文「费用日期不在住院期间：费用发生日期超出住院日期范围，或一次性补传费用明细」；domain/dictionaries/医保结算清单字段规范.md｜文号 国家医疗保障局《医疗保障基金结算清单填写规范》（医保办发〔2021〕34号修订）｜条款 §2 住院诊疗信息关键字段｜原文「手术及操作：名称 + 代码 + 日期 + 麻醉方式 + 术者/麻醉医师姓名与代码」；domain/rules/医保违规负面清单.md｜文号 国务院令第735号（医疗保障基金使用监督管理条例）｜条款 §3.6 虚构医疗服务项目常见表现｜原文「只下医嘱不做检查治疗；没有治疗设备而虚构项目收费；费用清单记录与医嘱或实际使用不符」",
+        "missing_records": [],
+        "lexicon_version": "2024.11-v1"
+      }
+    },
+    {
+      "category": "按日计费类",
+      "label": "绑定 visit:<住院号> 派生聚合事实，不引用单次执行",
+      "fact": {
+        "charge_line": {
+          "charge_line_id": "SNAP-DAILY",
+          "batch_no": "B-TEST",
+          "visit_no": "V-TEST",
+          "settlement_uid": "LS-TEST",
+          "kc22_uid": "KC22-1",
+          "item_code": "310102001",
+          "item_name": "床位费",
+          "amount": 4200,
+          "quantity": 11,
+          "unit": "天",
+          "charge_date": "2024-11-08",
+          "dept_code": "0301",
+          "dept_name": "普外科",
+          "category": "按日计费类",
+          "is_daily_billed": true,
+          "source_row_ref": "B-TEST.xlsx#医疗费用明细#4"
+        },
+        "execution_uid": "visit:V-TEST",
+        "evidence_refs": [
+          {
+            "kind": "费用行",
+            "ref": "SNAP-DAILY",
+            "source_row_ref": "B-TEST.xlsx#医疗费用明细#4",
+            "label": "收费明细行"
+          },
+          {
+            "kind": "住院事实",
+            "ref": "visit:V-TEST",
+            "source_row_ref": "B-TEST.xlsx#住院登记#2",
+            "label": "住院期间聚合事实（实际住院 11 天）"
+          }
+        ],
+        "is_derived": true,
+        "bind_state": "已装配",
+        "confidence": 1,
+        "matched_by": "rule:R3",
+        "basis_clause": "domain/rules/医保违规负面清单.md｜文号 国务院令第735号（医疗保障基金使用监督管理条例）｜条款 §4 智能审核规则条目 第 6 条｜原文「费用日期不在住院期间：费用发生日期超出住院日期范围，或一次性补传费用明细」；domain/rules/医保违规负面清单.md｜文号 国务院令第735号（医疗保障基金使用监督管理条例）｜条款 §3.3 重复收费 / 超标准收费 / 分解项目收费｜原文「按日计费项目收费数量大于实际住院天数」",
+        "missing_records": [],
+        "lexicon_version": "2024.11-v1"
+      }
+    }
+  ]
+}

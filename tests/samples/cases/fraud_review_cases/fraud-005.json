@@ -1,0 +1,17 @@
+{
+  "case_id": "fraud-005",
+  "title": "虚构医疗服务：无执行记录却收取手术费",
+  "source": "医疗保障基金使用监督管理条例 · 案例汇编",
+  "rule_refs": [
+    "负面清单 §3.6",
+    "R4"
+  ],
+  "facts": {
+    "item_name": "腹腔镜胆囊切除术",
+    "execution_records": 0
+  },
+  "expected": {
+    "conclusion": "违规",
+    "reason": "找不到对应执行记录"
+  }
+}

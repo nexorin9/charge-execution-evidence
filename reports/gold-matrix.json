@@ -1,0 +1,53 @@
+{
+  "generated_at": "2026-12-18T15:39:26.293Z",
+  "total": 60,
+  "positive": 30,
+  "negative": 30,
+  "confusion": {
+    "tp": 30,
+    "fn": 0,
+    "fp": 0,
+    "tn": 30
+  },
+  "precision": 1,
+  "recall": 1,
+  "f1": 1,
+  "accuracy": 1,
+  "exact_match": 60,
+  "exact_accuracy": 1,
+  "mismatches": [],
+  "byRejectReason": {
+    "DATE_OUT_OF_STAY": {
+      "expected": 4,
+      "correct": 4
+    },
+    "MISSING_VISIT_FACT": {
+      "expected": 3,
+      "correct": 3
+    },
+    "NO_CANDIDATE": {
+      "expected": 4,
+      "correct": 4
+    },
+    "DEPT_MISMATCH": {
+      "expected": 4,
+      "correct": 4
+    },
+    "SEMANTIC_MISMATCH": {
+      "expected": 5,
+      "correct": 5
+    },
+    "AMBIGUOUS_TIE": {
+      "expected": 3,
+      "correct": 3
+    },
+    "LOW_CONFIDENCE": {
+      "expected": 3,
+      "correct": 3
+    },
+    "DAILY_EXCEEDS_DAYS": {
+      "expected": 4,
+      "correct": 4
+    }
+  }
+}

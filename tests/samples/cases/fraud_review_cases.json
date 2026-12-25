@@ -1,0 +1,185 @@
+{
+  "case_set": "fraud_review_cases",
+  "count": 10,
+  "cases": [
+    {
+      "case_id": "fraud-001",
+      "title": "串换药品：低价药按高价药结算",
+      "source": "医疗保障基金使用监督管理条例 · 案例汇编",
+      "rule_refs": [
+        "负面清单 §3.4 第 2 项",
+        "R5"
+      ],
+      "facts": {
+        "ordered": "维生素C片",
+        "billed": "注射用头孢曲松钠"
+      },
+      "expected": {
+        "conclusion": "违规",
+        "reason": "执行项目与收费项目内涵不一致"
+      }
+    },
+    {
+      "case_id": "fraud-002",
+      "title": "重复收费：同一执行对应两条同项目费用行",
+      "source": "医疗保障基金使用监督管理条例 · 案例汇编",
+      "rule_refs": [
+        "负面清单 §3.3",
+        "R6"
+      ],
+      "facts": {
+        "execution_uid": "EX-0001",
+        "charge_line_ids": [
+          "CL-0001",
+          "CL-0002"
+        ]
+      },
+      "expected": {
+        "conclusion": "违规",
+        "reason": "同一执行同一项目不得重复收费"
+      }
+    },
+    {
+      "case_id": "fraud-003",
+      "title": "分解收费：全麻手术拆分为多项单独收费",
+      "source": "医疗保障基金使用监督管理条例 · 案例汇编",
+      "rule_refs": [
+        "负面清单 §3.3",
+        "R6"
+      ],
+      "facts": {
+        "parent_item": "腹腔镜胆囊切除术",
+        "sub_items": [
+          "麻醉费",
+          "手术巾费",
+          "缝合费"
+        ]
+      },
+      "expected": {
+        "conclusion": "违规",
+        "reason": "已含于手术项目内涵的子项不得另行收费"
+      }
+    },
+    {
+      "case_id": "fraud-004",
+      "title": "超标准收费：价格高于目录支付标准",
+      "source": "医疗保障基金使用监督管理条例 · 案例汇编",
+      "rule_refs": [
+        "负面清单 §3.3",
+        "R3"
+      ],
+      "facts": {
+        "item_name": "床位费",
+        "billed_unit_price": 80,
+        "catalog_unit_price": 45
+      },
+      "expected": {
+        "conclusion": "违规",
+        "reason": "按日计费项目单价高于目录标准"
+      }
+    },
+    {
+      "case_id": "fraud-005",
+      "title": "虚构医疗服务：无执行记录却收取手术费",
+      "source": "医疗保障基金使用监督管理条例 · 案例汇编",
+      "rule_refs": [
+        "负面清单 §3.6",
+        "R4"
+      ],
+      "facts": {
+        "item_name": "腹腔镜胆囊切除术",
+        "execution_records": 0
+      },
+      "expected": {
+        "conclusion": "违规",
+        "reason": "找不到对应执行记录"
+      }
+    },
+    {
+      "case_id": "fraud-006",
+      "title": "串换诊疗项目：检查检验按价格更高的项目结算",
+      "source": "医疗保障基金使用监督管理条例 · 案例汇编",
+      "rule_refs": [
+        "负面清单 §3.4 第 2 项",
+        "R5"
+      ],
+      "facts": {
+        "ordered": "血常规",
+        "billed": "全血细胞计数+五分类"
+      },
+      "expected": {
+        "conclusion": "违规",
+        "reason": "执行项目名称 / 编码与收费项目不匹配"
+      }
+    },
+    {
+      "case_id": "fraud-007",
+      "title": "无执行证据的检查检验费用",
+      "source": "医疗保障基金使用监督管理条例 · 案例汇编",
+      "rule_refs": [
+        "负面清单 §3.6",
+        "R4"
+      ],
+      "facts": {
+        "item_name": "胸部CT平扫",
+        "report_ref": ""
+      },
+      "expected": {
+        "conclusion": "违规",
+        "reason": "缺对应检验检查报告与执行记录"
+      }
+    },
+    {
+      "case_id": "fraud-008",
+      "title": "挂床住院：住院期间无实际诊疗执行",
+      "source": "医疗保障基金使用监督管理条例 · 案例汇编",
+      "rule_refs": [
+        "负面清单 §3.1"
+      ],
+      "facts": {
+        "admission_type": "门诊",
+        "execution_days": 0,
+        "actual_inpatient_days": 6
+      },
+      "expected": {
+        "conclusion": "违规",
+        "reason": "住院期间没有任何执行记录"
+      }
+    },
+    {
+      "case_id": "fraud-009",
+      "title": "超范围用药：超出医保目录支付限定",
+      "source": "医疗保障基金使用监督管理条例 · 案例汇编",
+      "rule_refs": [
+        "负面清单 §3.5"
+      ],
+      "facts": {
+        "drug": "注射用某单抗",
+        "limit_condition": "限二级以上医院且病理阳性",
+        "patient_condition": "门诊"
+      },
+      "expected": {
+        "conclusion": "违规",
+        "reason": "不符合医保目录支付限定条件"
+      }
+    },
+    {
+      "case_id": "fraud-010",
+      "title": "费用日期越出住院期间",
+      "source": "医疗保障基金使用监督管理条例 · 案例汇编",
+      "rule_refs": [
+        "负面清单 §4-6",
+        "R1"
+      ],
+      "facts": {
+        "admit_date": "2024-10-28",
+        "discharge_date": "2024-11-04",
+        "charge_date": "2024-11-06"
+      },
+      "expected": {
+        "conclusion": "违规",
+        "reason": "出院后发生的费用不得计入本次住院结算"
+      }
+    }
+  ]
+}

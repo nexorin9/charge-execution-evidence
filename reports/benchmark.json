@@ -1,0 +1,19 @@
+{
+  "generated_at": "2026-12-18T15:14:29.226Z",
+  "rows": 800,
+  "executions": 40,
+  "rounds": 5,
+  "first_round_ms": 51.29,
+  "best_ms": 40.81,
+  "median_ms": 44.04,
+  "worst_ms": 51.29,
+  "ms_per_row": 0.055,
+  "rows_per_second": 18167,
+  "heap_delta_mb": 8.89,
+  "rss_mb": 89.6,
+  "states": {
+    "已装配": 788,
+    "已拒判": 12
+  },
+  "mode": "deterministic"
+}

@@ -1,0 +1,18 @@
+{
+  "case_id": "qc-007",
+  "title": "按日计费数量超过实际住院天数",
+  "source": "医疗保障基金结算清单填写规范 · 质控案例",
+  "rule_refs": [
+    "负面清单 §3.3",
+    "R3"
+  ],
+  "facts": {
+    "item_name": "床位费",
+    "quantity": 12,
+    "actual_inpatient_days": 7
+  },
+  "expected": {
+    "conclusion": "违规",
+    "reason": "按日计费项目收费数量不得大于实际住院天数"
+  }
+}

@@ -1,0 +1,72 @@
+# electron-builder 打包配置（任务 54）
+# 产物输出到 dist/installers/（dist/ 已在 .gitignore 中排除，打包产物不提交进仓库）
+# 图标：assets/icon.png（512×512，由 assets/icon.svg 渲染）、托盘 assets/tray.png / tray@2x.png
+# 说明：electron-builder 与 Electron 运行时二进制未随仓库提交；院内打包机上执行 `npm run pack`
+#       时由 electron-builder 下载对应平台运行时并产出安装包（当前开发机离线，安装包实打未验，见 docs/install.md）。
+
+appId: com.hospital.charge-execution-evidence
+productName: 医保费用执行举证
+copyright: 院内医保办内部使用
+artifactName: charge-execution-evidence-${version}-${os}-${arch}.${ext}
+
+directories:
+  output: dist/installers
+  buildResources: assets
+
+# 只打入运行必需文件（源码 / 测试 / 样本 / 报告不进安装包）
+files:
+  - dist/main/**/*
+  - dist/renderer/**/*
+  - assets/icon.png
+  - assets/tray.png
+  - assets/tray@2x.png
+  - docs/install.md
+  - docs/errors.md
+  - package.json
+  - "!node_modules/**/*"
+
+asar: true
+compression: normal
+npmRebuild: false
+
+win:
+  target:
+    - target: nsis
+      arch:
+        - x64
+  icon: assets/icon.png
+  requestedExecutionLevel: asInvoker
+
+nsis:
+  oneClick: false
+  perMachine: false
+  allowToChangeInstallationDirectory: true
+  createDesktopShortcut: true
+  createStartMenuShortcut: true
+  shortcutName: 医保费用执行举证
+  uninstallDisplayName: 医保费用执行举证
+  deleteAppDataOnUninstall: false
+  language: 2052
+
+mac:
+  target:
+    - target: dmg
+      arch:
+        - x64
+        - arm64
+  icon: assets/icon.png
+  category: public.app-category.medical
+  identity: null
+
+linux:
+  target:
+    - target: AppImage
+      arch:
+        - x64
+    - target: deb
+      arch:
+        - x64
+  icon: assets/icon.png
+  category: Office
+  maintainer: 医保办信息岗
+  synopsis: 医保费用执行举证（桌面端）

@@ -1,0 +1,214 @@
+/* ==========================================================================
+ * 医保费用执行举证 · 语义层与组件令牌（Semantic / Components）
+ * --------------------------------------------------------------------------
+ * 本文件**只允许出现 var() 引用**，不得出现任何裸色值、裸字号、裸间距。
+ * 原始值一律在 tokens.css；本文件负责把原始值翻译成「组件能直接用」的语义名。
+ *
+ * 语义命名的三条规矩：
+ *   1. 状态色只表达状态（已确认 / 待人工确认 / 无执行证据 / 已写回），不作装饰；
+ *   2. 一个语义只在一个组件里用一次，别名不做二次抽象；
+ *   3. 状态永远「颜色 + 文字 + 图标」三重表达，不靠颜色单独承载含义。
+ *
+ * 用法：渲染进程入口 import 本文件即可（已内含 tokens.css 的 @import）。
+ * ========================================================================== */
+
+@import "./tokens.css";
+
+:root {
+  /* ----------------------------------------------------------------------
+   * 语义 · 表面与文字
+   * -------------------------------------------------------------------- */
+  --surface-app: var(--c-bg-page);
+  --surface-card: var(--c-bg-card);
+  --surface-raised: var(--c-bg-card);
+  --surface-sunken: var(--c-bg-sunken);
+  --surface-subtle: var(--c-bg-subtle);
+  --surface-hover: var(--c-bg-hover);
+  --surface-disabled: var(--c-bg-disabled);
+  --surface-inverse: var(--c-primary-ink);
+
+  --text-strong: var(--c-text-primary);
+  --text-body: var(--c-primary-ink);
+  --text-muted: var(--c-text-secondary);
+  --text-placeholder: var(--c-text-placeholder);
+  --text-on-accent: var(--c-text-inverse);
+  --text-link: var(--c-text-link);
+  --text-disabled: var(--c-text-disabled);
+
+  --border-subtle: var(--c-border);
+  --border-strong: var(--c-border-strong);
+  --border-input: var(--c-border-input);
+
+  /* ----------------------------------------------------------------------
+   * 语义 · 状态（绑定六态的唯一视觉口径）
+   * 已装配 = 中性 · 待人工确认 = 警告 · 已确认 = 成功
+   * 无执行证据 / 已拒判 = 错误 · 已写回 = 信息 · 写回失败 = 错误
+   * -------------------------------------------------------------------- */
+  --status-assembled-fg: var(--c-text-secondary);
+  --status-assembled-bg: var(--c-neutral-surface);
+
+  --status-pending-fg: var(--c-warning-text);
+  --status-pending-bg: var(--c-warning-surface);
+  --status-pending-dot: var(--c-warning);
+
+  --status-confirmed-fg: var(--c-success-text);
+  --status-confirmed-bg: var(--c-success-surface);
+  --status-confirmed-dot: var(--c-success);
+
+  --status-rejected-fg: var(--c-danger-text);
+  --status-rejected-bg: var(--c-danger-surface);
+  --status-rejected-dot: var(--c-danger);
+
+  --status-written-fg: var(--c-info-text);
+  --status-written-bg: var(--c-info-surface);
+  --status-written-dot: var(--c-info);
+
+  --status-failed-fg: var(--c-danger-text);
+  --status-failed-bg: var(--c-danger-surface);
+  --status-failed-dot: var(--c-danger);
+
+  /* 焦点环：2px 实心 + 2px 偏移，邻接对比 3:1 */
+  --focus-ring: 2px solid var(--c-ring);
+  --focus-ring-offset: 2px;
+
+  /* ----------------------------------------------------------------------
+   * 组件 · 按钮（三档高度 32 / 36 / 44，主按钮每屏最多一个）
+   * -------------------------------------------------------------------- */
+  --btn-height-sm: 32px;
+  --btn-height-md: 36px;
+  --btn-height-lg: 44px;
+  --btn-padding-x-sm: var(--space-3);
+  --btn-padding-x-md: var(--space-4);
+  --btn-padding-x-lg: var(--space-5);
+  --btn-radius: var(--radius-md);
+  --btn-font-size: var(--text-base);
+  --btn-gap: var(--space-2);
+  --btn-transition: background-color var(--dur-1) var(--ease-move),
+    border-color var(--dur-1) var(--ease-move), color var(--dur-1) var(--ease-move),
+    transform var(--dur-1) var(--ease-move), box-shadow var(--dur-1) var(--ease-move);
+
+  --btn-primary-bg: var(--c-primary);
+  --btn-primary-bg-hover: var(--c-primary-strong);
+  --btn-primary-fg: var(--c-text-inverse);
+  --btn-primary-border: var(--c-primary);
+
+  --btn-accent-bg: var(--c-accent-strong);
+  --btn-accent-bg-hover: var(--c-accent);
+  --btn-accent-fg: var(--c-text-inverse);
+  --btn-accent-border: var(--c-accent-strong);
+
+  --btn-secondary-bg: var(--c-bg-card);
+  --btn-secondary-bg-hover: var(--c-bg-hover);
+  --btn-secondary-fg: var(--c-text-primary);
+  --btn-secondary-border: var(--c-border-strong);
+
+  --btn-ghost-bg: var(--c-transparent);
+  --btn-ghost-bg-hover: var(--c-bg-hover);
+  --btn-ghost-fg: var(--c-text-secondary);
+
+  --btn-danger-bg: var(--c-danger);
+  --btn-danger-bg-hover: var(--c-danger-text);
+  --btn-danger-fg: var(--c-text-inverse);
+  --btn-danger-border: var(--c-danger);
+
+  --btn-disabled-bg: var(--surface-disabled);
+  --btn-disabled-fg: var(--text-disabled);
+  --btn-disabled-border: var(--c-border);
+
+  /* ----------------------------------------------------------------------
+   * 组件 · 表单
+   * -------------------------------------------------------------------- */
+  --input-height: var(--btn-height-md);
+  --input-padding-x: var(--space-3);
+  --input-padding-y: var(--space-2);
+  --input-radius: var(--radius-md);
+  --input-bg: var(--c-bg-card);
+  --input-border: var(--c-border-input);
+  --input-border-hover: var(--c-border-strong);
+  --input-border-focus: var(--c-primary);
+  --input-border-error: var(--c-danger);
+  --input-fg: var(--c-text-primary);
+  --input-placeholder: var(--text-placeholder);
+  --input-font-size: var(--text-base);
+  --label-font-size: var(--text-sm);
+  --field-error-fg: var(--c-danger-text);
+  --field-error-font-size: var(--text-xs);
+
+  /* ----------------------------------------------------------------------
+   * 组件 · 表格（核查类产品的主界面）
+   * -------------------------------------------------------------------- */
+  --table-header-bg: var(--surface-subtle);
+  --table-header-fg: var(--c-text-secondary);
+  --table-header-font-size: var(--text-xs);
+  --table-row-bg: var(--surface-card);
+  --table-row-bg-hover: var(--surface-hover);
+  --table-row-bg-selected: var(--c-primary-soft);
+  --table-row-fg: var(--c-text-primary);
+  --table-cell-padding-x: var(--space-3);
+  --table-cell-padding-y: var(--space-2);
+  --table-border: var(--border-subtle);
+  --table-numeric-align: right;
+  --table-numeric-font: var(--font-mono);
+  --table-numeric-feature: "tnum" 1;
+  --table-truncate-max-width: 320px;
+
+  /* ----------------------------------------------------------------------
+   * 组件 · 状态徽标（颜色 + 文字双表达）
+   * -------------------------------------------------------------------- */
+  --chip-radius: var(--radius-full);
+  --chip-padding-x: var(--space-2);
+  --chip-padding-y: var(--space-1);
+  --chip-font-size: var(--text-xs);
+  --chip-dot-size: var(--space-2);
+  --chip-gap: var(--space-1);
+
+  /* ----------------------------------------------------------------------
+   * 组件 · 面板 / 卡片 / 引用链下钻
+   * -------------------------------------------------------------------- */
+  --panel-radius: var(--radius-lg);
+  --panel-bg: var(--surface-card);
+  --panel-border: var(--border-subtle);
+  --panel-shadow: var(--shadow-card);
+  --panel-padding: var(--space-4);
+  --panel-title-font-size: var(--text-lg);
+  --panel-title-fg: var(--c-text-primary);
+
+  --sidebar-width: var(--layout-sidebar-width);
+  --header-height: var(--layout-header-height);
+  --content-max-width: var(--layout-content-max);
+  --detail-panel-width: var(--layout-panel-width);
+
+  /* ----------------------------------------------------------------------
+   * 组件 · 空态 / 错态 / 加载态
+   * -------------------------------------------------------------------- */
+  --state-empty-icon-size: var(--icon-lg);
+  --state-empty-title-fg: var(--c-text-primary);
+  --state-empty-desc-fg: var(--c-text-secondary);
+  --state-error-bg: var(--c-danger-surface);
+  --state-error-border: var(--c-danger);
+  --state-error-fg: var(--c-danger-text);
+  --state-skeleton-bg: var(--c-bg-subtle);
+  --state-skeleton-bg-strong: var(--c-bg-hover);
+
+  /* ----------------------------------------------------------------------
+   * 组件 · 对话框 / 抽屉 / toast
+   * -------------------------------------------------------------------- */
+  --dialog-width: 480px;
+  --dialog-radius: var(--radius-xl);
+  --dialog-shadow: var(--shadow-modal);
+  --dialog-backdrop: var(--c-backdrop);
+
+  --toast-radius: var(--radius-lg);
+  --toast-shadow: var(--shadow-overlay);
+  --toast-bg: var(--c-bg-card);
+  --toast-fg: var(--c-text-primary);
+  --toast-duration: 4000ms;
+
+  /* ----------------------------------------------------------------------
+   * 动效 · 降级（prefers-reduced-motion 下由 media query 覆写为 0）
+   * -------------------------------------------------------------------- */
+  --motion-panel: var(--dur-3);
+  --motion-view: var(--dur-4);
+  --motion-hover: var(--dur-2);
+  --motion-press: var(--dur-1);
+}

@@ -1,0 +1,138 @@
+{
+  "case_set": "settlement_qc_cases",
+  "count": 8,
+  "cases": [
+    {
+      "case_id": "qc-001",
+      "title": "主诊断不唯一",
+      "source": "医疗保障基金结算清单填写规范 · 质控案例",
+      "rule_refs": [
+        "清单 §3 第 4 条"
+      ],
+      "facts": {
+        "primary_diagnosis_count": 0
+      },
+      "expected": {
+        "conclusion": "退回",
+        "reason": "主诊断有且只有一个"
+      }
+    },
+    {
+      "case_id": "qc-002",
+      "title": "有手术操作但主手术不唯一",
+      "source": "医疗保障基金结算清单填写规范 · 质控案例",
+      "rule_refs": [
+        "清单 §3 第 4 条"
+      ],
+      "facts": {
+        "procedure_count": 2,
+        "primary_procedure_count": 2
+      },
+      "expected": {
+        "conclusion": "退回",
+        "reason": "主手术操作有且只有一个"
+      }
+    },
+    {
+      "case_id": "qc-003",
+      "title": "离院方式为医嘱转院但缺拟接收机构",
+      "source": "医疗保障基金结算清单填写规范 · 质控案例",
+      "rule_refs": [
+        "清单 §3 第 5 条"
+      ],
+      "facts": {
+        "discharge_mode": "2",
+        "receiver_name": "",
+        "receiver_code": ""
+      },
+      "expected": {
+        "conclusion": "退回",
+        "reason": "离院方式 2 / 3 时必须填写拟接收机构名称与代码"
+      }
+    },
+    {
+      "case_id": "qc-004",
+      "title": "费用发生日期早于入院日期",
+      "source": "医疗保障基金结算清单填写规范 · 质控案例",
+      "rule_refs": [
+        "负面清单 §4-6",
+        "R1"
+      ],
+      "facts": {
+        "admit_date": "2024-11-05",
+        "discharge_date": "2024-11-12",
+        "charge_date": "2024-11-03"
+      },
+      "expected": {
+        "conclusion": "违规",
+        "reason": "费用发生日期须在住院期间内"
+      }
+    },
+    {
+      "case_id": "qc-005",
+      "title": "收费金额与单价乘数量不勾稽",
+      "source": "医疗保障基金结算清单填写规范 · 质控案例",
+      "rule_refs": [
+        "R8 金额勾稽"
+      ],
+      "facts": {
+        "unit_price": 12.5,
+        "quantity": 4,
+        "amount": 60
+      },
+      "expected": {
+        "conclusion": "违规",
+        "reason": "金额 = 单价 × 数量（允许一分钱舍入）"
+      }
+    },
+    {
+      "case_id": "qc-006",
+      "title": "主诊断编码不符合 ICD-10 医保版结构",
+      "source": "医疗保障基金结算清单填写规范 · 质控案例",
+      "rule_refs": [
+        "医保发〔2019〕55号"
+      ],
+      "facts": {
+        "diagnosis_code": "K80.2A1B"
+      },
+      "expected": {
+        "conclusion": "退回",
+        "reason": "ICD-10 编码结构为字母 + 两位数字 + 可选小数扩展"
+      }
+    },
+    {
+      "case_id": "qc-007",
+      "title": "按日计费数量超过实际住院天数",
+      "source": "医疗保障基金结算清单填写规范 · 质控案例",
+      "rule_refs": [
+        "负面清单 §3.3",
+        "R3"
+      ],
+      "facts": {
+        "item_name": "床位费",
+        "quantity": 12,
+        "actual_inpatient_days": 7
+      },
+      "expected": {
+        "conclusion": "违规",
+        "reason": "按日计费项目收费数量不得大于实际住院天数"
+      }
+    },
+    {
+      "case_id": "qc-008",
+      "title": "住院诊疗信息与门诊慢特病诊疗信息同时填报",
+      "source": "医疗保障基金结算清单填写规范 · 质控案例",
+      "rule_refs": [
+        "清单 §2 分区互斥"
+      ],
+      "facts": {
+        "inpatient_section_filled": true,
+        "outpatient_chronic_filled": true
+      },
+      "expected": {
+        "conclusion": "退回",
+        "reason": "两个诊疗信息分区互斥，不得同时填报"
+      }
+    }
+  ]
+}

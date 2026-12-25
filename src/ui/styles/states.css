@@ -1,0 +1,161 @@
+/* ==========================================================================
+ * 状态层：加载骨架 / 空态 / 错态 + 动效降级
+ * 纪律：空态给下一步动作，错态给「错在哪 + 怎么改」，加载态给进度文案。
+ * ========================================================================== */
+
+.state-block {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-3);
+  padding: var(--space-8) var(--space-5);
+  text-align: center;
+  overflow: auto;
+}
+
+.state-block--loading {
+  align-items: flex-start;
+  justify-content: flex-start;
+  gap: var(--space-4);
+  padding: var(--space-5);
+}
+
+.state-block--empty {
+  align-items: center;
+  text-align: center;
+}
+
+.state-block--error {
+  align-items: flex-start;
+  padding: var(--space-5);
+  text-align: left;
+  color: var(--state-error-fg);
+  background: var(--state-error-bg);
+  border: 1px solid var(--state-error-border);
+  border-radius: var(--panel-radius);
+}
+
+.state-block__icon {
+  color: var(--text-muted);
+}
+
+.state-block--error .state-block__icon {
+  color: var(--state-error-fg);
+}
+
+.state-block__title {
+  font-size: var(--text-lg);
+  font-weight: var(--weight-semibold);
+  color: var(--state-empty-title-fg);
+}
+
+.state-block--error .state-block__title {
+  color: var(--state-error-fg);
+}
+
+.state-block__desc {
+  font-size: var(--text-base);
+  color: var(--state-empty-desc-fg);
+}
+
+.state-block--error .state-block__desc {
+  color: var(--state-error-fg);
+}
+
+.state-block__code {
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  color: var(--state-error-fg);
+}
+
+.state-block__progress {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  font-size: var(--text-sm);
+  color: var(--text-muted);
+}
+
+/* 等待指示：转圈 */
+.spinner {
+  width: var(--icon-md);
+  height: var(--icon-md);
+  border: var(--space-1) solid var(--border-strong);
+  border-top-color: var(--c-primary);
+  border-radius: var(--radius-full);
+  animation: cf-spin 900ms linear infinite;
+}
+
+@keyframes cf-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* 骨架占位条 */
+.skeleton-lines {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  width: 100%;
+  max-width: var(--layout-content-max);
+}
+
+.skeleton-line {
+  display: block;
+  height: var(--table-row-height-compact);
+  background: var(--state-skeleton-bg-strong);
+  border-radius: var(--radius-sm);
+  animation: cf-pulse 1200ms var(--ease-move) infinite;
+}
+
+/* 三档占位条宽度：按列的信息长度给不同长度，别让骨架看着像空表 */
+.skeleton-line--xs {
+  width: 40%;
+  height: var(--space-2);
+}
+
+.skeleton-line--sm {
+  width: 65%;
+  height: var(--space-3);
+}
+
+.skeleton-line--md {
+  width: 85%;
+  height: var(--space-3);
+}
+
+@keyframes cf-pulse {
+  0%,
+  100% {
+    opacity: 1;
+  }
+
+  50% {
+    opacity: 0.5;
+  }
+}
+
+/* ==========================================================================
+ * 动效降级：prefers-reduced-motion 下时长归零、位移取消
+ * ========================================================================== */
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --dur-1: 0ms;
+    --dur-2: 0ms;
+    --dur-3: 0ms;
+    --dur-4: 0ms;
+  }
+
+  .btn:active:not(:disabled) {
+    transform: none;
+  }
+
+  .spinner,
+  .skeleton-line {
+    animation: none;
+  }
+}

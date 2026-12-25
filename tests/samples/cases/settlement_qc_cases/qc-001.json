@@ -1,0 +1,15 @@
+{
+  "case_id": "qc-001",
+  "title": "主诊断不唯一",
+  "source": "医疗保障基金结算清单填写规范 · 质控案例",
+  "rule_refs": [
+    "清单 §3 第 4 条"
+  ],
+  "facts": {
+    "primary_diagnosis_count": 0
+  },
+  "expected": {
+    "conclusion": "退回",
+    "reason": "主诊断有且只有一个"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "case_id": "qc-005",
+  "title": "收费金额与单价乘数量不勾稽",
+  "source": "医疗保障基金结算清单填写规范 · 质控案例",
+  "rule_refs": [
+    "R8 金额勾稽"
+  ],
+  "facts": {
+    "unit_price": 12.5,
+    "quantity": 4,
+    "amount": 60
+  },
+  "expected": {
+    "conclusion": "违规",
+    "reason": "金额 = 单价 × 数量（允许一分钱舍入）"
+  }
+}

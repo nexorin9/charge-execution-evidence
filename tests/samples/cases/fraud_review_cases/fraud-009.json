@@ -1,0 +1,17 @@
+{
+  "case_id": "fraud-009",
+  "title": "超范围用药：超出医保目录支付限定",
+  "source": "医疗保障基金使用监督管理条例 · 案例汇编",
+  "rule_refs": [
+    "负面清单 §3.5"
+  ],
+  "facts": {
+    "drug": "注射用某单抗",
+    "limit_condition": "限二级以上医院且病理阳性",
+    "patient_condition": "门诊"
+  },
+  "expected": {
+    "conclusion": "违规",
+    "reason": "不符合医保目录支付限定条件"
+  }
+}

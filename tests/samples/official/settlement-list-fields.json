@@ -1,0 +1,1187 @@
+{
+  "spec": "医疗保障基金结算清单填写规范",
+  "version": "XJ-K01-2021",
+  "section_count": 5,
+  "sections": [
+    {
+      "section": "基本信息",
+      "count": 48
+    },
+    {
+      "section": "门诊慢特病诊疗信息",
+      "count": 6
+    },
+    {
+      "section": "住院诊疗信息",
+      "count": 45
+    },
+    {
+      "section": "医疗收费信息",
+      "count": 84
+    },
+    {
+      "section": "医保支付信息",
+      "count": 10
+    }
+  ],
+  "fields": [
+    {
+      "seq": 1,
+      "field_name": "清单流水号",
+      "section": "基本信息",
+      "required": true
+    },
+    {
+      "seq": 2,
+      "field_name": "结算单号",
+      "section": "基本信息",
+      "required": false
+    },
+    {
+      "seq": 3,
+      "field_name": "结算类型",
+      "section": "基本信息",
+      "required": true
+    },
+    {
+      "seq": 4,
+      "field_name": "结算方式",
+      "section": "基本信息",
+      "required": false
+    },
+    {
+      "seq": 5,
+      "field_name": "结算日期",
+      "section": "基本信息",
+      "required": true
+    },
+    {
+      "seq": 6,
+      "field_name": "统筹区编码",
+      "section": "基本信息",
+      "required": false
+    },
+    {
+      "seq": 7,
+      "field_name": "统筹区名称",
+      "section": "基本信息",
+      "required": true
+    },
+    {
+      "seq": 8,
+      "field_name": "定点医药机构类型",
+      "section": "基本信息",
+      "required": true
+    },
+    {
+      "seq": 9,
+      "field_name": "定点医药机构代码",
+      "section": "基本信息",
+      "required": true
+    },
+    {
+      "seq": 10,
+      "field_name": "定点医药机构名称",
+      "section": "基本信息",
+      "required": true
+    },
+    {
+      "seq": 11,
+      "field_name": "医疗机构等级",
+      "section": "基本信息",
+      "required": false
+    },
+    {
+      "seq": 12,
+      "field_name": "医疗机构类别",
+      "section": "基本信息",
+      "required": false
+    },
+    {
+      "seq": 13,
+      "field_name": "医保区划代码",
+      "section": "基本信息",
+      "required": true
+    },
+    {
+      "seq": 14,
+      "field_name": "医保区划名称",
+      "section": "基本信息",
+      "required": true
+    },
+    {
+      "seq": 15,
+      "field_name": "业务号",
+      "section": "基本信息",
+      "required": false
+    },
+    {
+      "seq": 16,
+      "field_name": "险种类型",
+      "section": "基本信息",
+      "required": true
+    },
+    {
+      "seq": 17,
+      "field_name": "参保类型",
+      "section": "基本信息",
+      "required": true
+    },
+    {
+      "seq": 18,
+      "field_name": "参保地编码",
+      "section": "基本信息",
+      "required": false
+    },
+    {
+      "seq": 19,
+      "field_name": "参保地名称",
+      "section": "基本信息",
+      "required": true
+    },
+    {
+      "seq": 20,
+      "field_name": "医保类型",
+      "section": "基本信息",
+      "required": true
+    },
+    {
+      "seq": 21,
+      "field_name": "结算期间开始日期",
+      "section": "基本信息",
+      "required": true
+    },
+    {
+      "seq": 22,
+      "field_name": "结算期间结束日期",
+      "section": "基本信息",
+      "required": true
+    },
+    {
+      "seq": 23,
+      "field_name": "姓名",
+      "section": "基本信息",
+      "required": false
+    },
+    {
+      "seq": 24,
+      "field_name": "性别",
+      "section": "基本信息",
+      "required": true
+    },
+    {
+      "seq": 25,
+      "field_name": "出生日期",
+      "section": "基本信息",
+      "required": true
+    },
+    {
+      "seq": 26,
+      "field_name": "年龄",
+      "section": "基本信息",
+      "required": true
+    },
+    {
+      "seq": 27,
+      "field_name": "国籍",
+      "section": "基本信息",
+      "required": false
+    },
+    {
+      "seq": 28,
+      "field_name": "民族",
+      "section": "基本信息",
+      "required": false
+    },
+    {
+      "seq": 29,
+      "field_name": "证件类型",
+      "section": "基本信息",
+      "required": true
+    },
+    {
+      "seq": 30,
+      "field_name": "证件号码",
+      "section": "基本信息",
+      "required": false
+    },
+    {
+      "seq": 31,
+      "field_name": "人员类别",
+      "section": "基本信息",
+      "required": false
+    },
+    {
+      "seq": 32,
+      "field_name": "职业",
+      "section": "基本信息",
+      "required": false
+    },
+    {
+      "seq": 33,
+      "field_name": "工作单位",
+      "section": "基本信息",
+      "required": false
+    },
+    {
+      "seq": 34,
+      "field_name": "联系电话",
+      "section": "基本信息",
+      "required": false
+    },
+    {
+      "seq": 35,
+      "field_name": "联系地址",
+      "section": "基本信息",
+      "required": false
+    },
+    {
+      "seq": 36,
+      "field_name": "户籍地址",
+      "section": "基本信息",
+      "required": false
+    },
+    {
+      "seq": 37,
+      "field_name": "代办人姓名",
+      "section": "基本信息",
+      "required": false
+    },
+    {
+      "seq": 38,
+      "field_name": "代办人证件号码",
+      "section": "基本信息",
+      "required": false
+    },
+    {
+      "seq": 39,
+      "field_name": "代办人联系电话",
+      "section": "基本信息",
+      "required": false
+    },
+    {
+      "seq": 40,
+      "field_name": "入院时间",
+      "section": "基本信息",
+      "required": true
+    },
+    {
+      "seq": 41,
+      "field_name": "出院时间",
+      "section": "基本信息",
+      "required": true
+    },
+    {
+      "seq": 42,
+      "field_name": "实际住院天数",
+      "section": "基本信息",
+      "required": true
+    },
+    {
+      "seq": 43,
+      "field_name": "住院号",
+      "section": "基本信息",
+      "required": false
+    },
+    {
+      "seq": 44,
+      "field_name": "门诊号",
+      "section": "基本信息",
+      "required": false
+    },
+    {
+      "seq": 45,
+      "field_name": "病案号",
+      "section": "基本信息",
+      "required": false
+    },
+    {
+      "seq": 46,
+      "field_name": "就诊科室",
+      "section": "基本信息",
+      "required": true
+    },
+    {
+      "seq": 47,
+      "field_name": "医保医师代码",
+      "section": "基本信息",
+      "required": true
+    },
+    {
+      "seq": 48,
+      "field_name": "医保医师姓名",
+      "section": "基本信息",
+      "required": false
+    },
+    {
+      "seq": 49,
+      "field_name": "门诊慢特病诊断名称",
+      "section": "门诊慢特病诊疗信息",
+      "required": true
+    },
+    {
+      "seq": 50,
+      "field_name": "门诊慢特病诊断代码",
+      "section": "门诊慢特病诊疗信息",
+      "required": true
+    },
+    {
+      "seq": 51,
+      "field_name": "门诊慢特病诊断日期",
+      "section": "门诊慢特病诊疗信息",
+      "required": true
+    },
+    {
+      "seq": 52,
+      "field_name": "门诊慢特病定点机构代码",
+      "section": "门诊慢特病诊疗信息",
+      "required": true
+    },
+    {
+      "seq": 53,
+      "field_name": "门诊慢特病定点机构名称",
+      "section": "门诊慢特病诊疗信息",
+      "required": true
+    },
+    {
+      "seq": 54,
+      "field_name": "门诊慢特病用药天数",
+      "section": "门诊慢特病诊疗信息",
+      "required": true
+    },
+    {
+      "seq": 55,
+      "field_name": "住院医疗类型",
+      "section": "住院诊疗信息",
+      "required": true
+    },
+    {
+      "seq": 56,
+      "field_name": "入院途径",
+      "section": "住院诊疗信息",
+      "required": false
+    },
+    {
+      "seq": 57,
+      "field_name": "入院科室代码",
+      "section": "住院诊疗信息",
+      "required": true
+    },
+    {
+      "seq": 58,
+      "field_name": "入院科室名称",
+      "section": "住院诊疗信息",
+      "required": true
+    },
+    {
+      "seq": 59,
+      "field_name": "出院科室代码",
+      "section": "住院诊疗信息",
+      "required": true
+    },
+    {
+      "seq": 60,
+      "field_name": "出院科室名称",
+      "section": "住院诊疗信息",
+      "required": true
+    },
+    {
+      "seq": 61,
+      "field_name": "转科科别",
+      "section": "住院诊疗信息",
+      "required": false
+    },
+    {
+      "seq": 62,
+      "field_name": "出院方式",
+      "section": "住院诊疗信息",
+      "required": false
+    },
+    {
+      "seq": 63,
+      "field_name": "离院方式",
+      "section": "住院诊疗信息",
+      "required": false
+    },
+    {
+      "seq": 64,
+      "field_name": "拟接收机构名称",
+      "section": "住院诊疗信息",
+      "required": true
+    },
+    {
+      "seq": 65,
+      "field_name": "拟接收机构代码",
+      "section": "住院诊疗信息",
+      "required": true
+    },
+    {
+      "seq": 66,
+      "field_name": "主诊断名称",
+      "section": "住院诊疗信息",
+      "required": true
+    },
+    {
+      "seq": 67,
+      "field_name": "主诊断代码",
+      "section": "住院诊疗信息",
+      "required": true
+    },
+    {
+      "seq": 68,
+      "field_name": "主诊断入院病情",
+      "section": "住院诊疗信息",
+      "required": true
+    },
+    {
+      "seq": 69,
+      "field_name": "其他诊断名称",
+      "section": "住院诊疗信息",
+      "required": false
+    },
+    {
+      "seq": 70,
+      "field_name": "其他诊断代码",
+      "section": "住院诊疗信息",
+      "required": false
+    },
+    {
+      "seq": 71,
+      "field_name": "其他诊断入院病情",
+      "section": "住院诊疗信息",
+      "required": false
+    },
+    {
+      "seq": 72,
+      "field_name": "主手术操作名称",
+      "section": "住院诊疗信息",
+      "required": true
+    },
+    {
+      "seq": 73,
+      "field_name": "主手术操作代码",
+      "section": "住院诊疗信息",
+      "required": true
+    },
+    {
+      "seq": 74,
+      "field_name": "主手术操作日期",
+      "section": "住院诊疗信息",
+      "required": true
+    },
+    {
+      "seq": 75,
+      "field_name": "主手术操作麻醉方式",
+      "section": "住院诊疗信息",
+      "required": true
+    },
+    {
+      "seq": 76,
+      "field_name": "主手术操作术者代码",
+      "section": "住院诊疗信息",
+      "required": true
+    },
+    {
+      "seq": 77,
+      "field_name": "主手术操作术者姓名",
+      "section": "住院诊疗信息",
+      "required": true
+    },
+    {
+      "seq": 78,
+      "field_name": "主手术操作麻醉医师代码",
+      "section": "住院诊疗信息",
+      "required": true
+    },
+    {
+      "seq": 79,
+      "field_name": "主手术操作麻醉医师姓名",
+      "section": "住院诊疗信息",
+      "required": true
+    },
+    {
+      "seq": 80,
+      "field_name": "其他手术操作名称",
+      "section": "住院诊疗信息",
+      "required": false
+    },
+    {
+      "seq": 81,
+      "field_name": "其他手术操作代码",
+      "section": "住院诊疗信息",
+      "required": false
+    },
+    {
+      "seq": 82,
+      "field_name": "其他手术操作日期",
+      "section": "住院诊疗信息",
+      "required": false
+    },
+    {
+      "seq": 83,
+      "field_name": "麻醉起止时间",
+      "section": "住院诊疗信息",
+      "required": true
+    },
+    {
+      "seq": 84,
+      "field_name": "手术及操作起止时间",
+      "section": "住院诊疗信息",
+      "required": true
+    },
+    {
+      "seq": 85,
+      "field_name": "责任护士姓名",
+      "section": "住院诊疗信息",
+      "required": false
+    },
+    {
+      "seq": 86,
+      "field_name": "责任护士代码",
+      "section": "住院诊疗信息",
+      "required": true
+    },
+    {
+      "seq": 87,
+      "field_name": "住院总费用",
+      "section": "住院诊疗信息",
+      "required": false
+    },
+    {
+      "seq": 88,
+      "field_name": "是否单病种",
+      "section": "住院诊疗信息",
+      "required": false
+    },
+    {
+      "seq": 89,
+      "field_name": "单病种编码",
+      "section": "住院诊疗信息",
+      "required": false
+    },
+    {
+      "seq": 90,
+      "field_name": "单病种名称",
+      "section": "住院诊疗信息",
+      "required": true
+    },
+    {
+      "seq": 91,
+      "field_name": "是否日间手术",
+      "section": "住院诊疗信息",
+      "required": true
+    },
+    {
+      "seq": 92,
+      "field_name": "日间手术病种编码",
+      "section": "住院诊疗信息",
+      "required": true
+    },
+    {
+      "seq": 93,
+      "field_name": "是否临床路径",
+      "section": "住院诊疗信息",
+      "required": false
+    },
+    {
+      "seq": 94,
+      "field_name": "临床路径名称",
+      "section": "住院诊疗信息",
+      "required": true
+    },
+    {
+      "seq": 95,
+      "field_name": "进入临床路径日期",
+      "section": "住院诊疗信息",
+      "required": true
+    },
+    {
+      "seq": 96,
+      "field_name": "退出临床路径日期",
+      "section": "住院诊疗信息",
+      "required": true
+    },
+    {
+      "seq": 97,
+      "field_name": "住院期间是否转科",
+      "section": "住院诊疗信息",
+      "required": false
+    },
+    {
+      "seq": 98,
+      "field_name": "住院期间是否转院",
+      "section": "住院诊疗信息",
+      "required": false
+    },
+    {
+      "seq": 99,
+      "field_name": "是否有出院带药",
+      "section": "住院诊疗信息",
+      "required": false
+    },
+    {
+      "seq": 100,
+      "field_name": "收费项目类别",
+      "section": "医疗收费信息",
+      "required": false
+    },
+    {
+      "seq": 101,
+      "field_name": "收费项目代码",
+      "section": "医疗收费信息",
+      "required": true
+    },
+    {
+      "seq": 102,
+      "field_name": "收费项目名称",
+      "section": "医疗收费信息",
+      "required": true
+    },
+    {
+      "seq": 103,
+      "field_name": "收费项目规格",
+      "section": "医疗收费信息",
+      "required": false
+    },
+    {
+      "seq": 104,
+      "field_name": "收费项目剂型",
+      "section": "医疗收费信息",
+      "required": false
+    },
+    {
+      "seq": 105,
+      "field_name": "收费单位",
+      "section": "医疗收费信息",
+      "required": false
+    },
+    {
+      "seq": 106,
+      "field_name": "收费单价",
+      "section": "医疗收费信息",
+      "required": true
+    },
+    {
+      "seq": 107,
+      "field_name": "收费数量",
+      "section": "医疗收费信息",
+      "required": true
+    },
+    {
+      "seq": 108,
+      "field_name": "收费金额",
+      "section": "医疗收费信息",
+      "required": true
+    },
+    {
+      "seq": 109,
+      "field_name": "自付比例",
+      "section": "医疗收费信息",
+      "required": false
+    },
+    {
+      "seq": 110,
+      "field_name": "医保支付比例",
+      "section": "医疗收费信息",
+      "required": false
+    },
+    {
+      "seq": 111,
+      "field_name": "自费金额",
+      "section": "医疗收费信息",
+      "required": true
+    },
+    {
+      "seq": 112,
+      "field_name": "乙类自付金额",
+      "section": "医疗收费信息",
+      "required": true
+    },
+    {
+      "seq": 113,
+      "field_name": "医保统筹支付金额",
+      "section": "医疗收费信息",
+      "required": true
+    },
+    {
+      "seq": 114,
+      "field_name": "个人账户支付金额",
+      "section": "医疗收费信息",
+      "required": true
+    },
+    {
+      "seq": 115,
+      "field_name": "个人现金支付金额",
+      "section": "医疗收费信息",
+      "required": true
+    },
+    {
+      "seq": 116,
+      "field_name": "医疗救助金额",
+      "section": "医疗收费信息",
+      "required": true
+    },
+    {
+      "seq": 117,
+      "field_name": "大病保险支付金额",
+      "section": "医疗收费信息",
+      "required": true
+    },
+    {
+      "seq": 118,
+      "field_name": "公务员补助金额",
+      "section": "医疗收费信息",
+      "required": true
+    },
+    {
+      "seq": 119,
+      "field_name": "企业补充保险支付金额",
+      "section": "医疗收费信息",
+      "required": true
+    },
+    {
+      "seq": 120,
+      "field_name": "居民大病保险金额",
+      "section": "医疗收费信息",
+      "required": true
+    },
+    {
+      "seq": 121,
+      "field_name": "收费日期",
+      "section": "医疗收费信息",
+      "required": true
+    },
+    {
+      "seq": 122,
+      "field_name": "费用发生日期",
+      "section": "医疗收费信息",
+      "required": true
+    },
+    {
+      "seq": 123,
+      "field_name": "执行科室代码",
+      "section": "医疗收费信息",
+      "required": true
+    },
+    {
+      "seq": 124,
+      "field_name": "执行科室名称",
+      "section": "医疗收费信息",
+      "required": true
+    },
+    {
+      "seq": 125,
+      "field_name": "开单医师代码",
+      "section": "医疗收费信息",
+      "required": true
+    },
+    {
+      "seq": 126,
+      "field_name": "开单医师姓名",
+      "section": "医疗收费信息",
+      "required": false
+    },
+    {
+      "seq": 127,
+      "field_name": "执行医师代码",
+      "section": "医疗收费信息",
+      "required": true
+    },
+    {
+      "seq": 128,
+      "field_name": "执行医师姓名",
+      "section": "医疗收费信息",
+      "required": false
+    },
+    {
+      "seq": 129,
+      "field_name": "执行时间",
+      "section": "医疗收费信息",
+      "required": true
+    },
+    {
+      "seq": 130,
+      "field_name": "药品批准文号",
+      "section": "医疗收费信息",
+      "required": false
+    },
+    {
+      "seq": 131,
+      "field_name": "药品通用名",
+      "section": "医疗收费信息",
+      "required": false
+    },
+    {
+      "seq": 132,
+      "field_name": "药品商品名",
+      "section": "医疗收费信息",
+      "required": false
+    },
+    {
+      "seq": 133,
+      "field_name": "药品生产企业",
+      "section": "医疗收费信息",
+      "required": false
+    },
+    {
+      "seq": 134,
+      "field_name": "药品剂型",
+      "section": "医疗收费信息",
+      "required": false
+    },
+    {
+      "seq": 135,
+      "field_name": "药品规格",
+      "section": "医疗收费信息",
+      "required": false
+    },
+    {
+      "seq": 136,
+      "field_name": "用药途径",
+      "section": "医疗收费信息",
+      "required": false
+    },
+    {
+      "seq": 137,
+      "field_name": "用药频次",
+      "section": "医疗收费信息",
+      "required": false
+    },
+    {
+      "seq": 138,
+      "field_name": "用药天数",
+      "section": "医疗收费信息",
+      "required": true
+    },
+    {
+      "seq": 139,
+      "field_name": "是否医保目录内",
+      "section": "医疗收费信息",
+      "required": false
+    },
+    {
+      "seq": 140,
+      "field_name": "医保目录编码",
+      "section": "医疗收费信息",
+      "required": false
+    },
+    {
+      "seq": 141,
+      "field_name": "医保目录名称",
+      "section": "医疗收费信息",
+      "required": true
+    },
+    {
+      "seq": 142,
+      "field_name": "医保目录类别",
+      "section": "医疗收费信息",
+      "required": false
+    },
+    {
+      "seq": 143,
+      "field_name": "医保目录剂型",
+      "section": "医疗收费信息",
+      "required": false
+    },
+    {
+      "seq": 144,
+      "field_name": "医保目录支付限定",
+      "section": "医疗收费信息",
+      "required": false
+    },
+    {
+      "seq": 145,
+      "field_name": "限制支付条件",
+      "section": "医疗收费信息",
+      "required": false
+    },
+    {
+      "seq": 146,
+      "field_name": "是否国家谈判药",
+      "section": "医疗收费信息",
+      "required": false
+    },
+    {
+      "seq": 147,
+      "field_name": "是否集中带量采购",
+      "section": "医疗收费信息",
+      "required": false
+    },
+    {
+      "seq": 148,
+      "field_name": "耗材名称",
+      "section": "医疗收费信息",
+      "required": true
+    },
+    {
+      "seq": 149,
+      "field_name": "耗材编码",
+      "section": "医疗收费信息",
+      "required": false
+    },
+    {
+      "seq": 150,
+      "field_name": "耗材规格",
+      "section": "医疗收费信息",
+      "required": false
+    },
+    {
+      "seq": 151,
+      "field_name": "耗材型号",
+      "section": "医疗收费信息",
+      "required": false
+    },
+    {
+      "seq": 152,
+      "field_name": "耗材生产企业",
+      "section": "医疗收费信息",
+      "required": false
+    },
+    {
+      "seq": 153,
+      "field_name": "耗材单价",
+      "section": "医疗收费信息",
+      "required": true
+    },
+    {
+      "seq": 154,
+      "field_name": "耗材数量",
+      "section": "医疗收费信息",
+      "required": true
+    },
+    {
+      "seq": 155,
+      "field_name": "耗材金额",
+      "section": "医疗收费信息",
+      "required": true
+    },
+    {
+      "seq": 156,
+      "field_name": "是否高值耗材",
+      "section": "医疗收费信息",
+      "required": false
+    },
+    {
+      "seq": 157,
+      "field_name": "耗材类别",
+      "section": "医疗收费信息",
+      "required": false
+    },
+    {
+      "seq": 158,
+      "field_name": "注册证号",
+      "section": "医疗收费信息",
+      "required": false
+    },
+    {
+      "seq": 159,
+      "field_name": "手术操作编码",
+      "section": "医疗收费信息",
+      "required": true
+    },
+    {
+      "seq": 160,
+      "field_name": "手术操作名称",
+      "section": "医疗收费信息",
+      "required": true
+    },
+    {
+      "seq": 161,
+      "field_name": "检验检查项目代码",
+      "section": "医疗收费信息",
+      "required": true
+    },
+    {
+      "seq": 162,
+      "field_name": "检验检查项目名称",
+      "section": "医疗收费信息",
+      "required": true
+    },
+    {
+      "seq": 163,
+      "field_name": "检验检查结果",
+      "section": "医疗收费信息",
+      "required": false
+    },
+    {
+      "seq": 164,
+      "field_name": "检验检查参考范围",
+      "section": "医疗收费信息",
+      "required": false
+    },
+    {
+      "seq": 165,
+      "field_name": "检查部位",
+      "section": "医疗收费信息",
+      "required": false
+    },
+    {
+      "seq": 166,
+      "field_name": "检查方法",
+      "section": "医疗收费信息",
+      "required": false
+    },
+    {
+      "seq": 167,
+      "field_name": "中医病名",
+      "section": "医疗收费信息",
+      "required": false
+    },
+    {
+      "seq": 168,
+      "field_name": "中医病名代码",
+      "section": "医疗收费信息",
+      "required": true
+    },
+    {
+      "seq": 169,
+      "field_name": "中医证候",
+      "section": "医疗收费信息",
+      "required": false
+    },
+    {
+      "seq": 170,
+      "field_name": "中医证候代码",
+      "section": "医疗收费信息",
+      "required": true
+    },
+    {
+      "seq": 171,
+      "field_name": "中药饮片名称",
+      "section": "医疗收费信息",
+      "required": true
+    },
+    {
+      "seq": 172,
+      "field_name": "中药饮片编码",
+      "section": "医疗收费信息",
+      "required": false
+    },
+    {
+      "seq": 173,
+      "field_name": "中药饮片单价",
+      "section": "医疗收费信息",
+      "required": true
+    },
+    {
+      "seq": 174,
+      "field_name": "中药饮片数量",
+      "section": "医疗收费信息",
+      "required": true
+    },
+    {
+      "seq": 175,
+      "field_name": "中药饮片金额",
+      "section": "医疗收费信息",
+      "required": true
+    },
+    {
+      "seq": 176,
+      "field_name": "床位费",
+      "section": "医疗收费信息",
+      "required": false
+    },
+    {
+      "seq": 177,
+      "field_name": "护理费",
+      "section": "医疗收费信息",
+      "required": false
+    },
+    {
+      "seq": 178,
+      "field_name": "检查费",
+      "section": "医疗收费信息",
+      "required": false
+    },
+    {
+      "seq": 179,
+      "field_name": "化验费",
+      "section": "医疗收费信息",
+      "required": false
+    },
+    {
+      "seq": 180,
+      "field_name": "治疗费",
+      "section": "医疗收费信息",
+      "required": false
+    },
+    {
+      "seq": 181,
+      "field_name": "手术费",
+      "section": "医疗收费信息",
+      "required": true
+    },
+    {
+      "seq": 182,
+      "field_name": "麻醉费",
+      "section": "医疗收费信息",
+      "required": false
+    },
+    {
+      "seq": 183,
+      "field_name": "药品费",
+      "section": "医疗收费信息",
+      "required": false
+    },
+    {
+      "seq": 184,
+      "field_name": "医保统筹基金支付",
+      "section": "医保支付信息",
+      "required": false
+    },
+    {
+      "seq": 185,
+      "field_name": "个人账户支付",
+      "section": "医保支付信息",
+      "required": false
+    },
+    {
+      "seq": 186,
+      "field_name": "大病保险支付",
+      "section": "医保支付信息",
+      "required": false
+    },
+    {
+      "seq": 187,
+      "field_name": "医疗救助支付",
+      "section": "医保支付信息",
+      "required": false
+    },
+    {
+      "seq": 188,
+      "field_name": "其他基金支付",
+      "section": "医保支付信息",
+      "required": false
+    },
+    {
+      "seq": 189,
+      "field_name": "个人自付",
+      "section": "医保支付信息",
+      "required": false
+    },
+    {
+      "seq": 190,
+      "field_name": "个人自费",
+      "section": "医保支付信息",
+      "required": false
+    },
+    {
+      "seq": 191,
+      "field_name": "医保支付合计",
+      "section": "医保支付信息",
+      "required": true
+    },
+    {
+      "seq": 192,
+      "field_name": "结算前总费用",
+      "section": "医保支付信息",
+      "required": false
+    },
+    {
+      "seq": 193,
+      "field_name": "基金支付比例",
+      "section": "医保支付信息",
+      "required": false
+    }
+  ]
+}

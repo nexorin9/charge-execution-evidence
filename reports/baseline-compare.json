@@ -1,0 +1,624 @@
+{
+  "generated_at": "2026-12-18T15:14:27.659Z",
+  "total": 60,
+  "baseline": {
+    "precision": 0.6154,
+    "recall": 0.8,
+    "exact_accuracy": 0.65,
+    "tp": 24,
+    "fp": 15,
+    "fn": 6,
+    "tn": 15
+  },
+  "product": {
+    "precision": 1,
+    "recall": 1,
+    "exact_accuracy": 1,
+    "tp": 30,
+    "fp": 0,
+    "fn": 0,
+    "tn": 30
+  },
+  "diffs": [
+    {
+      "id": "GP-01",
+      "note": "手术类编码/别名一致且同日唯一候选",
+      "expected": "已装配 → EX-GP-01-1",
+      "baseline": "已绑定 → EX-GP-01-1",
+      "product": "已装配 → EX-GP-01-1",
+      "baseline_correct": true,
+      "product_correct": true,
+      "changed": false
+    },
+    {
+      "id": "GP-02",
+      "note": "手术类编码/别名一致且同日唯一候选",
+      "expected": "已装配 → EX-GP-02-1",
+      "baseline": "已绑定 → EX-GP-02-1",
+      "product": "已装配 → EX-GP-02-1",
+      "baseline_correct": true,
+      "product_correct": true,
+      "changed": false
+    },
+    {
+      "id": "GP-03",
+      "note": "手术类编码/别名一致且同日唯一候选",
+      "expected": "已装配 → EX-GP-03-1",
+      "baseline": "已绑定 → EX-GP-03-1",
+      "product": "已装配 → EX-GP-03-1",
+      "baseline_correct": true,
+      "product_correct": true,
+      "changed": false
+    },
+    {
+      "id": "GP-04",
+      "note": "手术类编码/别名一致且同日唯一候选",
+      "expected": "已装配 → EX-GP-04-1",
+      "baseline": "已绑定 → EX-GP-04-1",
+      "product": "已装配 → EX-GP-04-1",
+      "baseline_correct": true,
+      "product_correct": true,
+      "changed": false
+    },
+    {
+      "id": "GP-05",
+      "note": "手术类编码/别名一致且同日唯一候选",
+      "expected": "已装配 → EX-GP-05-1",
+      "baseline": "已绑定 → EX-GP-05-1",
+      "product": "已装配 → EX-GP-05-1",
+      "baseline_correct": true,
+      "product_correct": true,
+      "changed": false
+    },
+    {
+      "id": "GP-06",
+      "note": "手术类编码/别名一致且同日唯一候选",
+      "expected": "已装配 → EX-GP-06-1",
+      "baseline": "已绑定 → EX-GP-06-1",
+      "product": "已装配 → EX-GP-06-1",
+      "baseline_correct": true,
+      "product_correct": true,
+      "changed": false
+    },
+    {
+      "id": "GP-07",
+      "note": "手术类编码/别名一致且同日唯一候选",
+      "expected": "已装配 → EX-GP-07-1",
+      "baseline": "已绑定 → EX-GP-07-1",
+      "product": "已装配 → EX-GP-07-1",
+      "baseline_correct": true,
+      "product_correct": true,
+      "changed": false
+    },
+    {
+      "id": "GP-08",
+      "note": "手术类编码/别名一致且同日唯一候选",
+      "expected": "已装配 → EX-GP-08-1",
+      "baseline": "已绑定 → EX-GP-08-1",
+      "product": "已装配 → EX-GP-08-1",
+      "baseline_correct": true,
+      "product_correct": true,
+      "changed": false
+    },
+    {
+      "id": "GP-09",
+      "note": "手术类编码/别名一致且同日唯一候选",
+      "expected": "已装配 → EX-GP-09-1",
+      "baseline": "已绑定 → EX-GP-09-1",
+      "product": "已装配 → EX-GP-09-1",
+      "baseline_correct": true,
+      "product_correct": true,
+      "changed": false
+    },
+    {
+      "id": "GP-10",
+      "note": "手术类编码/别名一致且同日唯一候选",
+      "expected": "已装配 → EX-GP-10-1",
+      "baseline": "已绑定 → EX-GP-10-1",
+      "product": "已装配 → EX-GP-10-1",
+      "baseline_correct": true,
+      "product_correct": true,
+      "changed": false
+    },
+    {
+      "id": "GE-01",
+      "note": "检查检验类 lab/exam 相容且编码一致",
+      "expected": "已装配 → EX-GE-01-1",
+      "baseline": "已绑定 → EX-GE-01-1",
+      "product": "已装配 → EX-GE-01-1",
+      "baseline_correct": true,
+      "product_correct": true,
+      "changed": false
+    },
+    {
+      "id": "GE-02",
+      "note": "检查检验类 lab/exam 相容且编码一致",
+      "expected": "已装配 → EX-GE-02-1",
+      "baseline": "已绑定 → EX-GE-02-1",
+      "product": "已装配 → EX-GE-02-1",
+      "baseline_correct": true,
+      "product_correct": true,
+      "changed": false
+    },
+    {
+      "id": "GE-03",
+      "note": "检查检验类 lab/exam 相容且编码一致",
+      "expected": "已装配 → EX-GE-03-1",
+      "baseline": "已绑定 → EX-GE-03-1",
+      "product": "已装配 → EX-GE-03-1",
+      "baseline_correct": true,
+      "product_correct": true,
+      "changed": false
+    },
+    {
+      "id": "GE-04",
+      "note": "检查检验类 lab/exam 相容且编码一致",
+      "expected": "已装配 → EX-GE-04-1",
+      "baseline": "已绑定 → EX-GE-04-1",
+      "product": "已装配 → EX-GE-04-1",
+      "baseline_correct": true,
+      "product_correct": true,
+      "changed": false
+    },
+    {
+      "id": "GE-05",
+      "note": "检查检验类 lab/exam 相容且编码一致",
+      "expected": "已装配 → EX-GE-05-1",
+      "baseline": "已绑定 → EX-GE-05-1",
+      "product": "已装配 → EX-GE-05-1",
+      "baseline_correct": true,
+      "product_correct": true,
+      "changed": false
+    },
+    {
+      "id": "GE-06",
+      "note": "检查检验类 lab/exam 相容且编码一致",
+      "expected": "已装配 → EX-GE-06-1",
+      "baseline": "已绑定 → EX-GE-06-1",
+      "product": "已装配 → EX-GE-06-1",
+      "baseline_correct": true,
+      "product_correct": true,
+      "changed": false
+    },
+    {
+      "id": "GE-07",
+      "note": "检查检验类 lab/exam 相容且编码一致",
+      "expected": "已装配 → EX-GE-07-1",
+      "baseline": "已绑定 → EX-GE-07-1",
+      "product": "已装配 → EX-GE-07-1",
+      "baseline_correct": true,
+      "product_correct": true,
+      "changed": false
+    },
+    {
+      "id": "GE-08",
+      "note": "检查检验类 lab/exam 相容且编码一致",
+      "expected": "已装配 → EX-GE-08-1",
+      "baseline": "已绑定 → EX-GE-08-1",
+      "product": "已装配 → EX-GE-08-1",
+      "baseline_correct": true,
+      "product_correct": true,
+      "changed": false
+    },
+    {
+      "id": "GO-01",
+      "note": "药品医嘱类 order/nursing 相容且编码一致",
+      "expected": "已装配 → EX-GO-01-1",
+      "baseline": "已绑定 → EX-GO-01-1",
+      "product": "已装配 → EX-GO-01-1",
+      "baseline_correct": true,
+      "product_correct": true,
+      "changed": false
+    },
+    {
+      "id": "GO-02",
+      "note": "药品医嘱类 order/nursing 相容且编码一致",
+      "expected": "已装配 → EX-GO-02-1",
+      "baseline": "已绑定 → EX-GO-02-1",
+      "product": "已装配 → EX-GO-02-1",
+      "baseline_correct": true,
+      "product_correct": true,
+      "changed": false
+    },
+    {
+      "id": "GO-03",
+      "note": "药品医嘱类 order/nursing 相容且编码一致",
+      "expected": "已装配 → EX-GO-03-1",
+      "baseline": "已绑定 → EX-GO-03-1",
+      "product": "已装配 → EX-GO-03-1",
+      "baseline_correct": true,
+      "product_correct": true,
+      "changed": false
+    },
+    {
+      "id": "GO-04",
+      "note": "药品医嘱类 order/nursing 相容且编码一致",
+      "expected": "已装配 → EX-GO-04-1",
+      "baseline": "已绑定 → EX-GO-04-1",
+      "product": "已装配 → EX-GO-04-1",
+      "baseline_correct": true,
+      "product_correct": true,
+      "changed": false
+    },
+    {
+      "id": "GO-05",
+      "note": "药品医嘱类 order/nursing 相容且编码一致",
+      "expected": "已装配 → EX-GO-05-1",
+      "baseline": "已绑定 → EX-GO-05-1",
+      "product": "已装配 → EX-GO-05-1",
+      "baseline_correct": true,
+      "product_correct": true,
+      "changed": false
+    },
+    {
+      "id": "GO-06",
+      "note": "药品医嘱类 order/nursing 相容且编码一致",
+      "expected": "已装配 → EX-GO-06-1",
+      "baseline": "已绑定 → EX-GO-06-1",
+      "product": "已装配 → EX-GO-06-1",
+      "baseline_correct": true,
+      "product_correct": true,
+      "changed": false
+    },
+    {
+      "id": "GD-01",
+      "note": "按日计费数量 1 ≤ 实际住院 11 天，绑定住院聚合事实",
+      "expected": "已装配 → visit:VG-D01",
+      "baseline": "拒判（同科室无执行→拒判）",
+      "product": "已装配 → visit:VG-D01",
+      "baseline_correct": false,
+      "product_correct": true,
+      "changed": true
+    },
+    {
+      "id": "GD-02",
+      "note": "按日计费数量 5 ≤ 实际住院 11 天，绑定住院聚合事实",
+      "expected": "已装配 → visit:VG-D02",
+      "baseline": "拒判（同科室无执行→拒判）",
+      "product": "已装配 → visit:VG-D02",
+      "baseline_correct": false,
+      "product_correct": true,
+      "changed": true
+    },
+    {
+      "id": "GD-03",
+      "note": "按日计费数量 10 ≤ 实际住院 11 天，绑定住院聚合事实",
+      "expected": "已装配 → visit:VG-D03",
+      "baseline": "拒判（同科室无执行→拒判）",
+      "product": "已装配 → visit:VG-D03",
+      "baseline_correct": false,
+      "product_correct": true,
+      "changed": true
+    },
+    {
+      "id": "GD-04",
+      "note": "按日计费数量 11 ≤ 实际住院 11 天，绑定住院聚合事实",
+      "expected": "已装配 → visit:VG-D04",
+      "baseline": "拒判（同科室无执行→拒判）",
+      "product": "已装配 → visit:VG-D04",
+      "baseline_correct": false,
+      "product_correct": true,
+      "changed": true
+    },
+    {
+      "id": "GD-05",
+      "note": "按日计费数量 7 ≤ 实际住院 11 天，绑定住院聚合事实",
+      "expected": "已装配 → visit:VG-D05",
+      "baseline": "拒判（同科室无执行→拒判）",
+      "product": "已装配 → visit:VG-D05",
+      "baseline_correct": false,
+      "product_correct": true,
+      "changed": true
+    },
+    {
+      "id": "GD-06",
+      "note": "按日计费数量 3 ≤ 实际住院 11 天，绑定住院聚合事实",
+      "expected": "已装配 → visit:VG-D06",
+      "baseline": "拒判（同科室无执行→拒判）",
+      "product": "已装配 → visit:VG-D06",
+      "baseline_correct": false,
+      "product_correct": true,
+      "changed": true
+    },
+    {
+      "id": "GN1-01",
+      "note": "R1 费用日期越出住院期间",
+      "expected": "已拒判（DATE_OUT_OF_STAY）",
+      "baseline": "已绑定 → EX-GN1-01-1",
+      "product": "已拒判（DATE_OUT_OF_STAY）",
+      "baseline_correct": false,
+      "product_correct": true,
+      "changed": true
+    },
+    {
+      "id": "GN1-02",
+      "note": "R1 费用日期越出住院期间",
+      "expected": "已拒判（DATE_OUT_OF_STAY）",
+      "baseline": "已绑定 → EX-GN1-02-1",
+      "product": "已拒判（DATE_OUT_OF_STAY）",
+      "baseline_correct": false,
+      "product_correct": true,
+      "changed": true
+    },
+    {
+      "id": "GN1-03",
+      "note": "R1 费用日期越出住院期间",
+      "expected": "已拒判（DATE_OUT_OF_STAY）",
+      "baseline": "已绑定 → EX-GN1-03-1",
+      "product": "已拒判（DATE_OUT_OF_STAY）",
+      "baseline_correct": false,
+      "product_correct": true,
+      "changed": true
+    },
+    {
+      "id": "GN1-04",
+      "note": "R1 费用日期越出住院期间",
+      "expected": "已拒判（DATE_OUT_OF_STAY）",
+      "baseline": "已绑定 → EX-GN1-04-1",
+      "product": "已拒判（DATE_OUT_OF_STAY）",
+      "baseline_correct": false,
+      "product_correct": true,
+      "changed": true
+    },
+    {
+      "id": "GN2-01",
+      "note": "缺住院登记事实",
+      "expected": "已拒判（MISSING_VISIT_FACT）",
+      "baseline": "拒判（无住院登记→拒判）",
+      "product": "已拒判（MISSING_VISIT_FACT）",
+      "baseline_correct": true,
+      "product_correct": true,
+      "changed": false
+    },
+    {
+      "id": "GN2-02",
+      "note": "缺住院登记事实",
+      "expected": "已拒判（MISSING_VISIT_FACT）",
+      "baseline": "拒判（无住院登记→拒判）",
+      "product": "已拒判（MISSING_VISIT_FACT）",
+      "baseline_correct": true,
+      "product_correct": true,
+      "changed": false
+    },
+    {
+      "id": "GN2-03",
+      "note": "缺住院登记事实",
+      "expected": "已拒判（MISSING_VISIT_FACT）",
+      "baseline": "拒判（无住院登记→拒判）",
+      "product": "已拒判（MISSING_VISIT_FACT）",
+      "baseline_correct": true,
+      "product_correct": true,
+      "changed": false
+    },
+    {
+      "id": "GN3-01",
+      "note": "无执行记录证据",
+      "expected": "已拒判（NO_CANDIDATE）",
+      "baseline": "拒判（同科室无执行→拒判）",
+      "product": "已拒判（NO_CANDIDATE）",
+      "baseline_correct": true,
+      "product_correct": true,
+      "changed": false
+    },
+    {
+      "id": "GN3-02",
+      "note": "无执行记录证据",
+      "expected": "已拒判（NO_CANDIDATE）",
+      "baseline": "拒判（同科室无执行→拒判）",
+      "product": "已拒判（NO_CANDIDATE）",
+      "baseline_correct": true,
+      "product_correct": true,
+      "changed": false
+    },
+    {
+      "id": "GN3-03",
+      "note": "无执行记录证据",
+      "expected": "已拒判（NO_CANDIDATE）",
+      "baseline": "拒判（同科室无执行→拒判）",
+      "product": "已拒判（NO_CANDIDATE）",
+      "baseline_correct": true,
+      "product_correct": true,
+      "changed": false
+    },
+    {
+      "id": "GN3-04",
+      "note": "无执行记录证据",
+      "expected": "已拒判（NO_CANDIDATE）",
+      "baseline": "拒判（同科室无执行→拒判）",
+      "product": "已拒判（NO_CANDIDATE）",
+      "baseline_correct": true,
+      "product_correct": true,
+      "changed": false
+    },
+    {
+      "id": "GN4-01",
+      "note": "R2 执行科室不一致",
+      "expected": "已拒判（DEPT_MISMATCH）",
+      "baseline": "拒判（同科室无执行→拒判）",
+      "product": "已拒判（DEPT_MISMATCH）",
+      "baseline_correct": true,
+      "product_correct": true,
+      "changed": false
+    },
+    {
+      "id": "GN4-02",
+      "note": "R2 执行科室不一致",
+      "expected": "已拒判（DEPT_MISMATCH）",
+      "baseline": "拒判（同科室无执行→拒判）",
+      "product": "已拒判（DEPT_MISMATCH）",
+      "baseline_correct": true,
+      "product_correct": true,
+      "changed": false
+    },
+    {
+      "id": "GN4-03",
+      "note": "R2 执行科室不一致",
+      "expected": "已拒判（DEPT_MISMATCH）",
+      "baseline": "拒判（同科室无执行→拒判）",
+      "product": "已拒判（DEPT_MISMATCH）",
+      "baseline_correct": true,
+      "product_correct": true,
+      "changed": false
+    },
+    {
+      "id": "GN4-04",
+      "note": "R2 执行科室不一致",
+      "expected": "已拒判（DEPT_MISMATCH）",
+      "baseline": "拒判（同科室无执行→拒判）",
+      "product": "已拒判（DEPT_MISMATCH）",
+      "baseline_correct": true,
+      "product_correct": true,
+      "changed": false
+    },
+    {
+      "id": "GN5-01",
+      "note": "候选项目内涵不一致（串换风险）",
+      "expected": "已拒判（SEMANTIC_MISMATCH）",
+      "baseline": "已绑定 → EX-GN5-01-1",
+      "product": "已拒判（SEMANTIC_MISMATCH）",
+      "baseline_correct": false,
+      "product_correct": true,
+      "changed": true
+    },
+    {
+      "id": "GN5-02",
+      "note": "候选项目内涵不一致（串换风险）",
+      "expected": "已拒判（SEMANTIC_MISMATCH）",
+      "baseline": "已绑定 → EX-GN5-02-1",
+      "product": "已拒判（SEMANTIC_MISMATCH）",
+      "baseline_correct": false,
+      "product_correct": true,
+      "changed": true
+    },
+    {
+      "id": "GN5-03",
+      "note": "候选项目内涵不一致（串换风险）",
+      "expected": "已拒判（SEMANTIC_MISMATCH）",
+      "baseline": "已绑定 → EX-GN5-03-1",
+      "product": "已拒判（SEMANTIC_MISMATCH）",
+      "baseline_correct": false,
+      "product_correct": true,
+      "changed": true
+    },
+    {
+      "id": "GN5-04",
+      "note": "候选项目内涵不一致（串换风险）",
+      "expected": "已拒判（SEMANTIC_MISMATCH）",
+      "baseline": "已绑定 → EX-GN5-04-1",
+      "product": "已拒判（SEMANTIC_MISMATCH）",
+      "baseline_correct": false,
+      "product_correct": true,
+      "changed": true
+    },
+    {
+      "id": "GN5-05",
+      "note": "候选项目内涵不一致（串换风险）",
+      "expected": "已拒判（SEMANTIC_MISMATCH）",
+      "baseline": "已绑定 → EX-GN5-05-1",
+      "product": "已拒判（SEMANTIC_MISMATCH）",
+      "baseline_correct": false,
+      "product_correct": true,
+      "changed": true
+    },
+    {
+      "id": "GN6-01",
+      "note": "两候选同分，一律拒判",
+      "expected": "已拒判（AMBIGUOUS_TIE）",
+      "baseline": "已绑定 → EX-GN6-01-A",
+      "product": "已拒判（AMBIGUOUS_TIE）",
+      "baseline_correct": false,
+      "product_correct": true,
+      "changed": true
+    },
+    {
+      "id": "GN6-02",
+      "note": "两候选同分，一律拒判",
+      "expected": "已拒判（AMBIGUOUS_TIE）",
+      "baseline": "已绑定 → EX-GN6-02-A",
+      "product": "已拒判（AMBIGUOUS_TIE）",
+      "baseline_correct": false,
+      "product_correct": true,
+      "changed": true
+    },
+    {
+      "id": "GN6-03",
+      "note": "两候选同分，一律拒判",
+      "expected": "已拒判（AMBIGUOUS_TIE）",
+      "baseline": "已绑定 → EX-GN6-03-A",
+      "product": "已拒判（AMBIGUOUS_TIE）",
+      "baseline_correct": false,
+      "product_correct": true,
+      "changed": true
+    },
+    {
+      "id": "GN7-01",
+      "note": "名称包含 0.85 加 25 天邻近度，置信度 0.7475 < 0.75",
+      "expected": "已拒判（LOW_CONFIDENCE）",
+      "baseline": "已绑定 → EX-GN7-01-1",
+      "product": "已拒判（LOW_CONFIDENCE）",
+      "baseline_correct": false,
+      "product_correct": true,
+      "changed": true
+    },
+    {
+      "id": "GN7-02",
+      "note": "名称包含 0.85 加 25 天邻近度，置信度 0.7475 < 0.75",
+      "expected": "已拒判（LOW_CONFIDENCE）",
+      "baseline": "已绑定 → EX-GN7-02-1",
+      "product": "已拒判（LOW_CONFIDENCE）",
+      "baseline_correct": false,
+      "product_correct": true,
+      "changed": true
+    },
+    {
+      "id": "GN7-03",
+      "note": "名称包含 0.85 加 25 天邻近度，置信度 0.7475 < 0.75",
+      "expected": "已拒判（LOW_CONFIDENCE）",
+      "baseline": "已绑定 → EX-GN7-03-1",
+      "product": "已拒判（LOW_CONFIDENCE）",
+      "baseline_correct": false,
+      "product_correct": true,
+      "changed": true
+    },
+    {
+      "id": "GN8-01",
+      "note": "R3 按日计费 12 天超出实际住院 11 天",
+      "expected": "已拒判（DAILY_EXCEEDS_DAYS）",
+      "baseline": "拒判（同科室无执行→拒判）",
+      "product": "已拒判（DAILY_EXCEEDS_DAYS）",
+      "baseline_correct": true,
+      "product_correct": true,
+      "changed": false
+    },
+    {
+      "id": "GN8-02",
+      "note": "R3 按日计费 13 天超出实际住院 11 天",
+      "expected": "已拒判（DAILY_EXCEEDS_DAYS）",
+      "baseline": "拒判（同科室无执行→拒判）",
+      "product": "已拒判（DAILY_EXCEEDS_DAYS）",
+      "baseline_correct": true,
+      "product_correct": true,
+      "changed": false
+    },
+    {
+      "id": "GN8-03",
+      "note": "R3 按日计费 15 天超出实际住院 11 天",
+      "expected": "已拒判（DAILY_EXCEEDS_DAYS）",
+      "baseline": "拒判（同科室无执行→拒判）",
+      "product": "已拒判（DAILY_EXCEEDS_DAYS）",
+      "baseline_correct": true,
+      "product_correct": true,
+      "changed": false
+    },
+    {
+      "id": "GN8-04",
+      "note": "R3 按日计费 20 天超出实际住院 11 天",
+      "expected": "已拒判（DAILY_EXCEEDS_DAYS）",
+      "baseline": "拒判（同科室无执行→拒判）",
+      "product": "已拒判（DAILY_EXCEEDS_DAYS）",
+      "baseline_correct": true,
+      "product_correct": true,
+      "changed": false
+    }
+  ]
+}

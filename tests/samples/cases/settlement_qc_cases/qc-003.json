@@ -1,0 +1,17 @@
+{
+  "case_id": "qc-003",
+  "title": "离院方式为医嘱转院但缺拟接收机构",
+  "source": "医疗保障基金结算清单填写规范 · 质控案例",
+  "rule_refs": [
+    "清单 §3 第 5 条"
+  ],
+  "facts": {
+    "discharge_mode": "2",
+    "receiver_name": "",
+    "receiver_code": ""
+  },
+  "expected": {
+    "conclusion": "退回",
+    "reason": "离院方式 2 / 3 时必须填写拟接收机构名称与代码"
+  }
+}

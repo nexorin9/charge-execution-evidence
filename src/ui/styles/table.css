@@ -1,0 +1,114 @@
+/* ==========================================================================
+ * 表格层：费用事实单主表（核查类产品的主界面）
+ * 规范来源：uis/UI_BASELINE.md 五、组件规范（表格）
+ *   表头粘性固定 / 行悬停高亮 / 数值列右对齐 + tabular-nums /
+ *   长文本截断 / 超过 200 行分页
+ * ========================================================================== */
+
+.fact-table-region {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  min-height: 0;
+  overflow: auto;
+  background: var(--surface-card);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--panel-radius);
+  box-shadow: var(--panel-shadow);
+}
+
+.fact-table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  font-size: var(--text-sm);
+}
+
+.fact-table thead th {
+  position: sticky;
+  top: 0;
+  z-index: var(--z-sticky);
+  height: var(--table-header-height);
+  padding: var(--table-cell-padding-y) var(--table-cell-padding-x);
+  font-size: var(--table-header-font-size);
+  font-weight: var(--weight-semibold);
+  text-align: left;
+  white-space: nowrap;
+  color: var(--table-header-fg);
+  background: var(--table-header-bg);
+  border-bottom: 1px solid var(--border-strong);
+}
+
+.fact-table tbody td {
+  height: var(--table-row-height);
+  padding: var(--table-cell-padding-y) var(--table-cell-padding-x);
+  white-space: nowrap;
+  color: var(--table-row-fg);
+  background: var(--table-row-bg);
+  border-bottom: 1px solid var(--table-border);
+}
+
+/* 悬停与选中：两者可区分 */
+.fact-row {
+  cursor: pointer;
+  transition: background-color var(--motion-hover) var(--ease-move);
+}
+
+.fact-row:hover td {
+  background: var(--table-row-bg-hover);
+}
+
+.fact-row--selected td {
+  background: var(--table-row-bg-selected);
+}
+
+/* 数值列：右对齐 + 等宽数字 */
+.fact-table .cell-numeric {
+  text-align: right;
+  font-family: var(--table-numeric-font);
+  font-variant-numeric: tabular-nums;
+}
+
+.fact-table thead .cell-numeric {
+  text-align: right;
+}
+
+.fact-table .cell-mono {
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  color: var(--text-muted);
+}
+
+.fact-table .cell-truncate {
+  max-width: var(--table-truncate-max-width);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.fact-table .cell-state {
+  width: 1%;
+}
+
+/* ---------------------------------------------------------------- 分页条 */
+
+.pager {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+  padding: var(--space-2) var(--space-3);
+  background: var(--surface-subtle);
+  border-top: 1px solid var(--table-border);
+  font-size: var(--text-xs);
+  color: var(--text-muted);
+}
+
+.pager__summary {
+  font-variant-numeric: tabular-nums;
+}
+
+.pager__actions {
+  display: flex;
+  gap: var(--space-2);
+}

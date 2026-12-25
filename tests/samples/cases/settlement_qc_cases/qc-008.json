@@ -1,0 +1,16 @@
+{
+  "case_id": "qc-008",
+  "title": "住院诊疗信息与门诊慢特病诊疗信息同时填报",
+  "source": "医疗保障基金结算清单填写规范 · 质控案例",
+  "rule_refs": [
+    "清单 §2 分区互斥"
+  ],
+  "facts": {
+    "inpatient_section_filled": true,
+    "outpatient_chronic_filled": true
+  },
+  "expected": {
+    "conclusion": "退回",
+    "reason": "两个诊疗信息分区互斥，不得同时填报"
+  }
+}

@@ -1,0 +1,33 @@
+# 依赖与构建产物
+node_modules/
+dist/
+build/
+coverage/
+.next/
+.nuxt/
+target/
+.vite/
+
+# 运行时数据与日志（本地批次、导出件、日志）
+out/
+data/
+logs/
+settlement-inbox/
+*.log
+*.tmp
+*.temp
+.cache/
+__pycache__/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# 凭据与本地环境
+.env
+.env.*
+!.env.example
+
+# round 元数据（不属于产品仓库）
+score.json
+
+# 注意：qrcode.jpg 是 README 关注区块引用的公众号二维码，**不得**排除

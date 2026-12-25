@@ -1,0 +1,16 @@
+{
+  "case_id": "qc-002",
+  "title": "有手术操作但主手术不唯一",
+  "source": "医疗保障基金结算清单填写规范 · 质控案例",
+  "rule_refs": [
+    "清单 §3 第 4 条"
+  ],
+  "facts": {
+    "procedure_count": 2,
+    "primary_procedure_count": 2
+  },
+  "expected": {
+    "conclusion": "退回",
+    "reason": "主手术操作有且只有一个"
+  }
+}

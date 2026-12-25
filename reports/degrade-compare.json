@@ -1,0 +1,26 @@
+{
+  "generated_at": "2026-12-18T15:14:28.334Z",
+  "total": 60,
+  "mode": "reachable",
+  "model_calls": 35,
+  "model_success": 35,
+  "summary": {
+    "deterministic": {
+      "已装配": 30,
+      "已拒判": 30
+    },
+    "reachable": {
+      "待人工确认": 30,
+      "已装配": 6,
+      "已拒判": 24
+    },
+    "degraded": {
+      "待人工确认": 30,
+      "已装配": 6,
+      "已拒判": 24
+    }
+  },
+  "reachable_diff_count": 30,
+  "degraded_diff_count": 30,
+  "overreach": 0
+}
